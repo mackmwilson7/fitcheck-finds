@@ -6,30 +6,30 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light;--ink:#1b1718;--soft:#6d6668;--plum:#6b1329;--rose:#f5f4f3;--line:#e2dfde}
+:root{color-scheme:light;--ink:#14233a;--soft:#5a6b80;--accent:#2c5c9e;--panel:#edf3f9;--line:#d8e2ec}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px}
 body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 "Hanken Grotesk",system-ui,sans-serif}
 h1,h2,h3{font-family:"Hanken Grotesk",system-ui,sans-serif;font-weight:500;letter-spacing:-.025em;line-height:1.05;margin:0;text-wrap:balance}p{margin:0}
 img{display:block;width:100%;height:100%;object-fit:cover}
 button,select{font:500 16px "Hanken Grotesk",system-ui,sans-serif;color:inherit;cursor:pointer}
-a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--plum);outline-offset:3px}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .w{max-width:1400px;margin:auto;padding:0 max(16px,3vw)}
 header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
 header .w{display:flex;align-items:center;gap:4px 24px;min-height:68px;flex-wrap:wrap}
-.logo{font:600 24px "Hanken Grotesk",system-ui,sans-serif;letter-spacing:-.03em;color:var(--ink);text-decoration:none;margin-right:auto}
+.logo{font:600 24px "Hanken Grotesk",system-ui,sans-serif;letter-spacing:-.03em;color:var(--ink);text-decoration:none;margin-right:auto}.logo,.hero h1{color:var(--accent)!important}
 nav{display:flex;gap:2px}nav a{color:var(--soft);text-decoration:none;min-height:44px;display:flex;align-items:center;padding:0 14px}
-nav a[aria-current]{color:var(--ink);box-shadow:inset 0 -2px var(--ink)}
+nav a[aria-current]{color:var(--accent);box-shadow:inset 0 -2px var(--accent)}
 /* shapes: arch = boho, square = city, half arch = both */
 .boho{border-radius:50% 50% 0 0/36% 36% 0 0}.city{border-radius:0}.mix{border-radius:62% 0 0 0/40% 0 0 0}
 .hero{overflow:hidden;border-bottom:1px solid var(--line)}
 .hero .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;padding-top:clamp(24px,4vw,48px)}
 .hero h1{font-size:clamp(40px,6vw,84px);flex:1 1 9em}.hero p{flex:0 1 270px;font-size:17px;color:var(--soft);padding-bottom:10px}
 .sky{display:grid;grid-template-columns:repeat(7,1fr);gap:clamp(4px,.8vw,12px);align-items:end;height:clamp(250px,34vw,500px);margin-top:28px}
-.sky button{border:0;padding:0;overflow:hidden;background:var(--rose);height:var(--h)}
+.sky button{border:0;padding:0;overflow:hidden;background:var(--panel);height:var(--h)}
 .key{color:var(--soft);font-size:15px}.key .w{display:flex;flex-wrap:wrap;gap:10px 32px;padding-block:14px;align-items:center}
 .key span{display:inline-flex;gap:10px;align-items:center}.key i{width:15px;height:21px;border:1.5px solid var(--ink);display:block}
 .moods{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px;padding:40px 0 8px}
-.moods button{border:0;background:none;padding:0;text-align:center}.moods span{display:block;aspect-ratio:4/5;overflow:hidden;border-radius:999px 999px 0 0;background:var(--rose);margin-bottom:8px;border:0}
+.moods button{border:0;background:none;padding:0;text-align:center}.moods span{display:block;aspect-ratio:4/5;overflow:hidden;border-radius:999px 999px 0 0;background:var(--panel);margin-bottom:8px;border:0}
 .moods [aria-pressed=true] span{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--ink)}.moods [aria-pressed=true]{font-weight:600}
 h2.s{font-size:clamp(32px,4.6vw,56px)}
 .bar{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:32px 0 10px}
@@ -39,25 +39,25 @@ select{min-height:46px;border:1px solid var(--line);background:#fff;padding:0 10
 .g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px clamp(12px,2vw,28px);padding:20px 0 80px}
 @media(min-width:1001px){.g>:nth-child(4n+2),.g>:nth-child(4n){transform:translateY(44px)}}
 @media(max-width:1000px){.g{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.it{position:relative}.ph{display:block;width:100%;aspect-ratio:3/4;background:var(--rose);border:0;padding:0;overflow:hidden}
+.it{position:relative}.ph{display:block;width:100%;aspect-ratio:3/4;background:var(--panel);border:0;padding:0;overflow:hidden}
 .ph img{transition:transform .6s}.ph:hover img{transform:scale(1.04)}
 .fr{position:relative}.tag{position:absolute;left:0;bottom:0;background:#fff;color:var(--ink);font-weight:500;padding:6px 14px 0 0;pointer-events:none;line-height:1.3}
-.tag.u{background:var(--plum);color:#fff;padding:6px 12px}
+.tag.u{background:var(--accent);color:#fff;padding:6px 12px}
 .hrt{position:absolute;right:6px;bottom:8px;width:44px;height:44px;border:0;border-radius:50%;background:#fff;display:grid;place-items:center}
-.hrt svg{width:22px;fill:none;stroke:var(--ink);stroke-width:1.6}.hrt[aria-pressed=true]{background:var(--plum)}.hrt[aria-pressed=true] svg{fill:#fff;stroke:#fff}
+.hrt svg{width:22px;fill:none;stroke:var(--ink);stroke-width:1.6}.hrt[aria-pressed=true]{background:var(--accent)}.hrt[aria-pressed=true] svg{fill:#fff;stroke:#fff}
 .nm{font-weight:500;margin-top:12px;line-height:1.25}.br{color:var(--soft);font-size:15px}
-.no{display:grid;place-items:center;height:100%;padding:18px;text-align:center;font:20px "Hanken Grotesk",sans-serif;color:var(--plum)}
+.no{display:grid;place-items:center;height:100%;padding:18px;text-align:center;font:20px "Hanken Grotesk",sans-serif;color:var(--accent)}
 .more{display:block;margin:0 auto 88px;min-height:56px;padding:0 36px;border:1px solid var(--ink);background:#fff}
 .hd{padding:44px 0 8px}.hd p{color:var(--soft);margin-top:10px}
 .o{display:grid;gap:56px;padding:28px 0 80px;grid-template-columns:1fr 1fr}
-.o article{background:var(--rose);padding:clamp(16px,2.4vw,32px) clamp(16px,2.4vw,32px) 0;display:flex;flex-direction:column;gap:20px}
+.o article{background:var(--panel);padding:clamp(16px,2.4vw,32px) clamp(16px,2.4vw,32px) 0;display:flex;flex-direction:column;gap:20px}
 .o h3{font-size:clamp(26px,3vw,38px)}.o p{margin-top:6px}.o .tot{font-weight:600}.o .q{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;align-items:end;margin-top:auto}
 .o .q .ph{aspect-ratio:auto;height:clamp(150px,19vw,270px)}.o .q .ph:nth-child(2n){height:clamp(120px,15.5vw,220px)}
 .emp{padding:56px 0 104px;max-width:46ch}.emp p{margin:12px 0 22px;color:var(--soft)}
 .cta{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--ink);color:#fff;font-weight:500;text-decoration:none;border:0}
-dialog{border:0;padding:0;width:min(980px,94vw);max-height:92vh;color:var(--ink)}dialog::backdrop{background:rgba(27,23,24,.5)}
-.d{display:grid;grid-template-columns:1fr 1fr}.d .im{background:var(--rose);padding:24px 24px 0;min-height:420px}.d .im>div{overflow:hidden;height:100%}.d .tx{padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;gap:14px}
-.d h2{font-size:36px}.d .pr{font-size:22px;font-weight:600}.d s{font-weight:400;color:var(--soft)}.d .n{background:var(--rose);padding:10px 14px}.d .n.u{border-left:0;color:var(--plum)}
+dialog{border:0;padding:0;width:min(980px,94vw);max-height:92vh;color:var(--ink)}dialog::backdrop{background:rgba(20,35,58,.5)}
+.d{display:grid;grid-template-columns:1fr 1fr}.d .im{background:var(--panel);padding:24px 24px 0;min-height:420px}.d .im>div{overflow:hidden;height:100%}.d .tx{padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;gap:14px}
+.d h2{font-size:36px}.d .pr{font-size:22px;font-weight:600}.d s{font-weight:400;color:var(--soft)}.d .n{background:var(--panel);padding:10px 14px}.d .n.u{border-left:0;color:var(--accent)}
 .sv{min-height:50px;background:#fff;border:1px solid var(--ink);font-weight:500}.x{align-self:end;border:0;background:none;min-height:44px;padding:0 4px;text-decoration:underline}
 footer{border-top:1px solid var(--line);color:var(--soft);padding:40px 0;font-size:15px}footer p{max-width:78ch;margin-bottom:8px}
 @media(max-width:760px){header .w{padding-top:8px}nav{width:100%}nav a{padding:0 12px}.sky{grid-template-columns:repeat(5,1fr);height:62vw}.sky button:nth-child(n+6){display:none}
@@ -89,7 +89,7 @@ const sel=(k,l,o)=>`<select data-k="${k}" id="s-${k}" aria-label="${l}">${o.map(
 const V={
 shop(){const cats=[...new Set(live.map(x=>x.category))],moods=[...new Set(live.flatMap(x=>x.mood||[]))].map(k=>{const a=live.filter(x=>(x.mood||[]).includes(k));return [k,a.length,a[Math.min(3,a.length-1)]]}).filter(x=>x[1]>2).sort((a,b)=>b[1]-a[1]).slice(0,8);
 return `<section class="hero"><div class="w"><div class="top"><h1>Boho, with a city streak</h1><p>${live.length} pieces, ${live.filter(x=>x.used).length} of them secondhand. New finds every week.</p></div><div class="sky">${live.slice(0,7).map((x,i)=>`<button class="${shp(x)}" style="--h:${H[i]}" data-o="${esc(x.id)}" aria-label="View ${esc(x.name)}">${img(x,"eager")}</button>`).join("")}</div></div></section>
-<div class="key"><div class="w"><span><i class="boho"></i>Arches are boho</span><span><i class="city"></i>Square windows are city</span><span><i class="mix"></i>Half and half is both</span><span><i style="background:var(--plum);border-color:var(--plum)"></i>Burgundy tags are secondhand</span></div></div>
+<div class="key"><div class="w"><span><i class="boho"></i>Arches are boho</span><span><i class="city"></i>Square windows are city</span><span><i class="mix"></i>Half and half is both</span><span><i style="background:var(--accent);border-color:var(--accent)"></i>Blue tags are secondhand</span></div></div>
 <div class="w"><div class="moods" role="group" aria-label="Mood">${moods.map(([k,,x])=>`<button ${P("mood",k)}><span>${img(x)}</span>${esc(k)}</button>`).join("")}</div>
 <div class="bar"><div class="seg" role="group" aria-label="Vibe">${[["all","All"],["boho","Boho"],["city","City"]].map(([v,t])=>`<button ${P("vibe",v)}>${t}</button>`).join("")}</div><div class="seg" role="group" aria-label="New or secondhand">${[["all","Everything"],["new","New"],["used","Secondhand"]].map(([v,t])=>`<button ${P("src",v)}>${t}</button>`).join("")}</div>${sel("cat","Category",[["","All categories"],...cats.map(c=>[c,c])])}${sel("price","Price",[["","Any price"],["30","Under $30"],["50","Under $50"],["100","Under $100"]])}${sel("sort","Sort",[["","Featured"],["low","Price, low to high"],["high","Price, high to low"]])}<span class="cnt" id="cnt" role="status"></span></div><div id="res"></div></div>`},
 outfits(){return `<div class="w">${hd("Get dressed","Whole outfits from what's in the shop. Tap any piece to see it.")}<div class="o">${B[0].outfits.map(o=>{const p=o.items.map(i=>all[i]).filter(x=>x&&!x.gone);return p.length<3?"":`<article><div><h3>${esc(o.name)}</h3><p>${esc(o.note)}</p><p class="tot">About ${m(p.reduce((s,x)=>s+eff(x),0))} for all ${p.length}</p></div><div class="q">${p.map(x=>ph(x)).join("")}</div></article>`}).join("")}</div></div>`},
