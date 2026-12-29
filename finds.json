@@ -4,203 +4,560 @@
    "date": "2026-12-28",
    "items": [
     {
-     "id": "2026-12-28-alpaca-crew",
-     "shape": "sweater",
-     "name": "Lofty baby alpaca oversized crew",
-     "shop": "Quince, Fig Burgundy",
-     "price": 90,
-     "was": null,
-     "why": "The slouchy oxblood knit that anchors everything. Free returns for 365 days.",
-     "fit": "Cut oversized already, so size down if between sizes.",
-     "url": "https://www.quince.com/women/women-s-lofty-baby-alpaca-oversized-crew?color=fig-burgundy&gender=women",
-     "color": "#8a1c3a",
-     "trim": "#641029"
-    },
-    {
-     "id": "2026-12-28-bella-jeans",
-     "shape": "jeans",
-     "name": "Bella stretch wide-leg jeans",
-     "shop": "Quince, Deep Rinse",
-     "price": 50,
-     "was": null,
-     "why": "The go-to wide leg, in a dark rinse that dresses up.",
-     "fit": "High rise, four lengths.",
-     "url": "https://www.quince.com/women/stretch-high-rise-wide-leg-jeans-30?color=deep-rinse&gender=women",
-     "color": "#1b2c4c",
-     "trim": "#0c172c"
-    },
-    {
-     "id": "2026-12-28-stride-cuffed",
-     "shape": "cuffed",
-     "name": "High rise stride cuffed jeans",
-     "shop": "Gap, light indigo",
-     "price": 59.99,
-     "was": 89.95,
-     "why": "A big turned-up cuff in a light vintage wash.",
-     "fit": "Loose; Gap suggests sizing down for a slimmer fit.",
-     "url": "https://www.gap.com/browse/product.do?pid=740118002",
-     "color": "#86a6c9",
-     "trim": "#5d80a8"
-    },
-    {
-     "id": "2026-12-28-dorene-boots",
-     "shape": "boot",
-     "name": "Dorene block heel booties",
-     "shop": "Steve Madden at Macy's, Burgundy Leather",
-     "price": 95.4,
-     "was": 159,
-     "why": "Square toe, glossy oxblood, walkable 1.25 inch heel.",
-     "fit": "Macy's says true to size.",
-     "url": "https://www.macys.com/shop/product/steve-madden-womens-dorene-block-heel-ankle-booties?ID=27368325",
-     "color": "#6b1329",
-     "trim": "#3a0815"
-    },
-    {
-     "id": "2026-12-28-mylie-bag",
-     "shape": "bag",
-     "name": "The Mylie suede shoulder bag",
-     "shop": "Madewell at Nordstrom, Sangria",
-     "price": 75.2,
-     "was": 188,
-     "why": "Slouchy red suede, real leather. The extra 20% off ends December 29.",
+     "id": "2026-12-28-claudelle-tank",
+     "category": "Tops",
+     "vibe": [
+      "boho"
+     ],
+     "name": "Claudelle Tank",
+     "brand": "Free People",
+     "shop": "Free People",
+     "color": "Burgundy and gold stripe",
+     "price": 69.95,
+     "was": 98,
+     "cart": 34.98,
+     "why": "Brocade-look stripes with tie straps. Made to be layered under a jacket.",
      "fit": "",
-     "url": "https://www.nordstrom.com/s/the-mylie-suede-shoulder-bag/8903864",
-     "color": "#a23a4c",
-     "trim": "#6f1c2d"
+     "url": "https://www.freepeople.com/shop/claudelle-tank/?color=069",
+     "image": "https://images.urbndata.com/is/image/FreePeople/114910797_069_a?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640"
+    },
+    {
+     "id": "2026-12-28-barn-jacket",
+     "category": "Jackets",
+     "vibe": [
+      "boho",
+      "city"
+     ],
+     "name": "Faux Fur Collar Barn Jacket",
+     "brand": "Maeve",
+     "shop": "Anthropologie",
+     "color": "Blue gray",
+     "price": 119.95,
+     "was": 188,
+     "cart": 47.98,
+     "why": "A barn jacket with a fluffy collar: half farm, half downtown.",
+     "fit": "Boxy, relaxed shape.",
+     "url": "https://www.anthropologie.com/shop/maeve-faux-fur-collar-barn-jacket2?color=004&type=STANDARD",
+     "image": "https://images.urbndata.com/is/image/Anthropologie/4133929420138_004_b?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640"
+    },
+    {
+     "id": "2026-12-28-plaid-petal-maxi",
+     "category": "Dresses",
+     "vibe": [
+      "boho"
+     ],
+     "name": "Plaid Petal Maxi Dress",
+     "brand": "Free People",
+     "shop": "Free People",
+     "color": "Brown plaid",
+     "price": 99.95,
+     "was": 228,
+     "cart": 49.98,
+     "why": "Floaty tiers and brown plaid. Throw a leather jacket over it.",
+     "fit": "",
+     "url": "https://www.freepeople.com/shop/plaid-petal-maxi-dress/?color=211",
+     "image": "https://images.urbndata.com/is/image/FreePeople/113577241_211_a?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640"
     },
     {
      "id": "2026-12-28-west-village-bomber",
-     "shape": "bomber",
-     "name": "West Village faux leather bomber",
-     "shop": "Abercrombie, Espresso",
+     "category": "Jackets",
+     "vibe": [
+      "city"
+     ],
+     "name": "West Village Faux Leather Bomber",
+     "brand": "Abercrombie & Fitch",
+     "shop": "Abercrombie",
+     "color": "Espresso",
      "price": 112,
      "was": 160,
-     "why": "The worn-in brown jacket look. Showed as $112 or $128 depending on color, so check Espresso.",
+     "cart": null,
+     "why": "The worn-in brown leather look, without the leather price.",
      "fit": "Reviewers say it runs somewhat large.",
      "url": "https://www.abercrombie.com/shop/us/p/a-and-f-west-village-vegan-leather-bomber-jacket-63354821",
-     "color": "#55301f",
-     "trim": "#331a0f"
+     "image": "https://img.abercrombie.com/is/image/anf/KIC_144-6174-00221-478_model1?policy=product-medium"
     },
     {
-     "id": "2026-12-28-mesh-mock-neck",
-     "shape": "top",
-     "name": "Flocked mesh mock neck top",
-     "shop": "Abercrombie, Rich Brown",
-     "price": 55,
+     "id": "2026-12-28-encore-flares",
+     "category": "Jeans & pants",
+     "vibe": [
+      "boho"
+     ],
+     "name": "Encore Embroidered Flare Jeans",
+     "brand": "We The Free",
+     "shop": "Free People",
+     "color": "Red ombre",
+     "price": 129.95,
+     "was": 248,
+     "cart": 64.97,
+     "why": "Embroidered ombre flares. The whole outfit, basically.",
+     "fit": "High rise with a flared leg.",
+     "url": "https://www.freepeople.com/shop/we-the-free-encore-embroidered-high-rise-flare-jeans/?color=060",
+     "image": "https://images.urbndata.com/is/image/FreePeople/114930225_060_d?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640"
+    },
+    {
+     "id": "2026-12-28-tall-riding-boots",
+     "category": "Shoes",
+     "vibe": [
+      "boho",
+      "city"
+     ],
+     "name": "Tall Riding Boots",
+     "brand": "By Anthropologie",
+     "shop": "Anthropologie",
+     "color": "Dark brown",
+     "price": 199.95,
+     "was": 278,
+     "cart": 79.98,
+     "why": "Chocolate boots with a wrapped buckle strap, for dresses and tucked-in denim.",
+     "fit": "Comes in whole-plus-half size pairs.",
+     "url": "https://www.anthropologie.com/shop/by-anthropologie-tall-riding-boots22?color=020&type=STANDARD",
+     "image": "https://images.urbndata.com/is/image/Anthropologie/111170924_020_p?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640"
+    },
+    {
+     "id": "2026-12-28-mylie-bag",
+     "category": "Bags",
+     "vibe": [
+      "boho",
+      "city"
+     ],
+     "name": "The Mylie Suede Shoulder Bag",
+     "brand": "Madewell",
+     "shop": "Nordstrom",
+     "color": "Sangria",
+     "price": 75.2,
+     "was": 188,
+     "cart": null,
+     "why": "Slouchy red suede. The extra 20% off ends December 29.",
+     "fit": "",
+     "url": "https://www.nordstrom.com/s/the-mylie-suede-shoulder-bag/8903864",
+     "image": "https://n.nordstrommedia.com/it/69e69944-18d4-4a61-946f-08f910dded5a.jpeg?w=780&h=1170"
+    },
+    {
+     "id": "2026-12-28-farley-tunic",
+     "category": "Tops",
+     "vibe": [
+      "boho"
+     ],
+     "name": "Farley Velvet Tunic",
+     "brand": "Free People",
+     "shop": "Free People",
+     "color": "Wine brown",
+     "price": 69.95,
+     "was": 168,
+     "cart": 34.98,
+     "why": "Crushed velvet with tie sleeves. Open over a cami or buttoned up.",
+     "fit": "Loose and drapey.",
+     "url": "https://www.freepeople.com/shop/farley-velvet-tunic/?color=020",
+     "image": "https://images.urbndata.com/is/image/FreePeople/113927255_020_a?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640"
+    },
+    {
+     "id": "2026-12-28-alpaca-crew",
+     "category": "Knits",
+     "vibe": [
+      "city"
+     ],
+     "name": "Lofty Baby Alpaca Oversized Crew",
+     "brand": "Quince",
+     "shop": "Quince",
+     "color": "Fig burgundy",
+     "price": 90,
      "was": null,
-     "why": "Sheer brown floral, good under jackets or alone.",
-     "fit": "Reviewers say true to size.",
-     "url": "https://www.abercrombie.com/shop/us/p/flocked-mesh-mock-neck-top-64031319",
-     "color": "#7a4238",
-     "trim": "#35130f"
+     "cart": null,
+     "why": "The slouchy oxblood knit that goes with everything.",
+     "fit": "Cut oversized already.",
+     "url": "https://www.quince.com/women/women-s-lofty-baby-alpaca-oversized-crew?color=fig-burgundy&gender=women",
+     "image": "https://images.quince.com/6j3EdhJzjZBtSpcJ6iiDuh/5a81de54dad6659c5879b9b077925f8d/W-SWT-243-FIGBURG-01-EDITED.jpg?w=800&q=70&fm=webp"
+    },
+    {
+     "id": "2026-12-28-pinstripe-trousers",
+     "category": "Jeans & pants",
+     "vibe": [
+      "city"
+     ],
+     "name": "Sketchy Pinstripe Trousers",
+     "brand": "Free People",
+     "shop": "Free People",
+     "color": "Rust brown",
+     "price": 69.95,
+     "was": 148,
+     "cart": 34.98,
+     "why": "Wide pinstripe trousers that make a plain white tee look planned.",
+     "fit": "Wide leg.",
+     "url": "https://www.freepeople.com/shop/sketchy-pinstripe-trousers/?color=021",
+     "image": "https://images.urbndata.com/is/image/FreePeople/112555842_021_e?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640"
+    },
+    {
+     "id": "2026-12-28-dorene-boots",
+     "category": "Shoes",
+     "vibe": [
+      "city"
+     ],
+     "name": "Dorene Block Heel Booties",
+     "brand": "Steve Madden",
+     "shop": "Macy's",
+     "color": "Burgundy leather",
+     "price": 95.4,
+     "was": 159,
+     "cart": null,
+     "why": "Square toe, glossy oxblood, a heel you can walk in.",
+     "fit": "Macy's says true to size.",
+     "url": "https://www.macys.com/shop/product/steve-madden-womens-dorene-block-heel-ankle-booties?ID=27368325",
+     "image": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/38522375_fpx.tif?op_sharpen=1&wid=700&fit=fit,1&fmt=webp"
+    },
+    {
+     "id": "2026-12-28-sweater-lace-dress",
+     "category": "Dresses",
+     "vibe": [
+      "boho",
+      "city"
+     ],
+     "name": "Sweater Lace Midi Dress",
+     "brand": "By Anthropologie",
+     "shop": "Anthropologie",
+     "color": "Chocolate",
+     "price": 129.95,
+     "was": 198,
+     "cart": 51.98,
+     "why": "A slouchy sweater on top, sheer lace below. Two outfits in one.",
+     "fit": "Relaxed on top.",
+     "url": "https://www.anthropologie.com/shop/by-anthropologie-sweater-lace-midi-dress2?color=020&type=STANDARD",
+     "image": "https://images.urbndata.com/is/image/Anthropologie/4130936640011_020_b?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640"
     },
     {
      "id": "2026-12-28-ivy-vest",
-     "shape": "vest",
-     "name": "1990s embroidered sweater vest",
-     "shop": "Ivy, secondhand on Etsy",
+     "category": "Vintage",
+     "vibe": [
+      "boho"
+     ],
+     "name": "1990s Embroidered Sweater Vest",
+     "brand": "Ivy",
+     "shop": "Etsy, secondhand",
+     "color": "Cream and wine floral",
      "price": 26.99,
      "was": null,
-     "why": "Cream knit with wine-red flowers. Only one exists.",
-     "fit": "One secondhand size only; see the listing.",
+     "cart": null,
+     "why": "Cream knit with wine-red flowers and little beads. Only one exists.",
+     "fit": "One size only; see the listing.",
      "url": "https://www.etsy.com/listing/4642585690/ivy-womens-sweater-vest-size-small-cream",
-     "color": "#eadfca",
-     "trim": "#7b1a35"
+     "image": "https://i.etsystatic.com/56315344/r/il/82b10a/9057247370/il_1080xN.9057247370_16lp.jpg"
+    },
+    {
+     "id": "2026-12-28-jenna-jeans",
+     "category": "Jeans & pants",
+     "vibe": [
+      "city"
+     ],
+     "name": "Jenna Mid Rise Relaxed Jeans",
+     "brand": "Pilcro",
+     "shop": "Anthropologie",
+     "color": "Vintage blue",
+     "price": 89.95,
+     "was": 148,
+     "cart": 35.98,
+     "why": "Slouchy, faded and cuffed, like you found them in a really good thrift store.",
+     "fit": "Relaxed leg.",
+     "url": "https://www.anthropologie.com/shop/pilcro-jenna-mid-rise-relaxed-jeans32?color=093&type=STANDARD",
+     "image": "https://images.urbndata.com/is/image/Anthropologie/4122951690100_093_b2?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640"
+    },
+    {
+     "id": "2026-12-28-mesh-mock-neck",
+     "category": "Tops",
+     "vibe": [
+      "boho",
+      "city"
+     ],
+     "name": "Flocked Mesh Mock Neck Top",
+     "brand": "Abercrombie & Fitch",
+     "shop": "Abercrombie",
+     "color": "Rich brown",
+     "price": 55,
+     "was": null,
+     "cart": null,
+     "why": "Sheer brown florals for under jackets, slip dresses and vests.",
+     "fit": "Reviewers say true to size.",
+     "url": "https://www.abercrombie.com/shop/us/p/flocked-mesh-mock-neck-top-64031319",
+     "image": "https://img.abercrombie.com/is/image/anf/KIC_139-6788-00519-400_model1?policy=product-medium"
+    },
+    {
+     "id": "2026-12-28-colette-velvet",
+     "category": "Jeans & pants",
+     "vibe": [
+      "city"
+     ],
+     "name": "Colette Full Length Velvet Pants",
+     "brand": "Maeve",
+     "shop": "Anthropologie",
+     "color": "Deep green",
+     "price": 99.95,
+     "was": 158,
+     "cart": 39.98,
+     "why": "Wide-leg velvet that reads dressed up with zero effort.",
+     "fit": "Wide leg, full length.",
+     "url": "https://www.anthropologie.com/shop/maeve-colette-full-length-velvet-pants2?color=037&type=STANDARD",
+     "image": "https://images.urbndata.com/is/image/Anthropologie/4123942870118_037_b?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640"
+    },
+    {
+     "id": "2026-12-28-lace-trim-knit",
+     "category": "Knits",
+     "vibe": [
+      "boho"
+     ],
+     "name": "Cotton Silk Lace Trim Top",
+     "brand": "By Anthropologie",
+     "shop": "Anthropologie",
+     "color": "Navy",
+     "price": 89.95,
+     "was": 128,
+     "cart": 35.98,
+     "why": "A fitted pointelle knit with a scalloped lace neckline.",
+     "fit": "Fitted.",
+     "url": "https://www.anthropologie.com/shop/by-anthropologie-cotton-silk-lace-trim-top2?color=041&type=STANDARD",
+     "image": "https://images.urbndata.com/is/image/Anthropologie/4114326950362_041_b?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640"
     },
     {
      "id": "2026-12-28-spezial-maroon",
-     "shape": "shoe",
-     "name": "Handball Spezial sneakers",
-     "shop": "adidas at Nordstrom, Maroon",
+     "category": "Shoes",
+     "vibe": [
+      "city"
+     ],
+     "name": "Handball Spezial Sneakers",
+     "brand": "adidas",
+     "shop": "Nordstrom",
+     "color": "Maroon",
      "price": 110,
      "was": null,
-     "why": "Retro gum-sole adidas in maroon.",
+     "cart": null,
+     "why": "Retro gum-sole suede in the best shade of maroon.",
      "fit": "Many customers say it runs large.",
      "url": "https://www.nordstrom.com/s/handball-spezial-sneaker-women/9090820?color=MAROON%2F%20VANILLA%2F%20GOLD",
-     "color": "#7b1730",
-     "trim": "#f2e4c4"
+     "image": "https://n.nordstrommedia.com/it/8fd5b51b-1fe0-4885-8e85-d557e1ad86a0.jpeg?w=780&h=1170"
+    },
+    {
+     "id": "2026-12-28-floral-haze-henley",
+     "category": "Tops",
+     "vibe": [
+      "boho"
+     ],
+     "name": "Floral Haze Henley",
+     "brand": "We The Free",
+     "shop": "Free People",
+     "color": "Dusty rose",
+     "price": 49.95,
+     "was": 88,
+     "cart": 24.98,
+     "why": "A soft, faded henley with mismatched buttons and thumbholes.",
+     "fit": "Fitted.",
+     "url": "https://www.freepeople.com/shop/we-the-free-floral-haze-henley/?color=089",
+     "image": "https://images.urbndata.com/is/image/FreePeople/112497839_089_a?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640"
+    },
+    {
+     "id": "2026-12-28-wool-cotton-cardigan",
+     "category": "Knits",
+     "vibe": [
+      "city"
+     ],
+     "name": "Wool Cotton Cardigan",
+     "brand": "By Anthropologie",
+     "shop": "Anthropologie",
+     "color": "Red",
+     "price": 109.95,
+     "was": 168,
+     "cart": 43.98,
+     "why": "A bright red V-neck cardigan to wear buttoned as a top.",
+     "fit": "",
+     "url": "https://www.anthropologie.com/shop/by-anthropologie-wool-cotton-cardigan2?color=060&type=STANDARD",
+     "image": "https://images.urbndata.com/is/image/Anthropologie/4114640400007_060_b?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640"
+    },
+    {
+     "id": "2026-12-28-bella-jeans",
+     "category": "Jeans & pants",
+     "vibe": [
+      "city"
+     ],
+     "name": "Bella Stretch Wide Leg Jeans",
+     "brand": "Quince",
+     "shop": "Quince",
+     "color": "Deep rinse",
+     "price": 50,
+     "was": null,
+     "cart": null,
+     "why": "The dark, clean wide leg that makes everything look pulled together.",
+     "fit": "High rise, four lengths.",
+     "url": "https://www.quince.com/women/stretch-high-rise-wide-leg-jeans-30?color=deep-rinse&gender=women",
+     "image": "https://images.quince.com/6Kh3W7lcumS2oCCsgQt0nG/d416b1bf94a59a31907cacfc41fc97ce/W-PNT-171-DRNSE-01_EDITED.jpg?w=800&q=70&fm=webp"
+    },
+    {
+     "id": "2026-12-28-asymmetric-pullover",
+     "category": "Knits",
+     "vibe": [
+      "boho",
+      "city"
+     ],
+     "name": "Something More Asymmetric Pullover",
+     "brand": "Free People",
+     "shop": "Free People",
+     "color": "Navy fleck",
+     "price": 49.95,
+     "was": 98,
+     "cart": 24.98,
+     "why": "A ribbed knit with a big fold-over collar.",
+     "fit": "Slightly cropped.",
+     "url": "https://www.freepeople.com/shop/something-more-asymmetric-knit-pullover/?color=041",
+     "image": "https://images.urbndata.com/is/image/FreePeople/111943296_041_c?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640"
     },
     {
      "id": "2026-12-28-garnet-huggies",
-     "shape": "hoop",
-     "name": "Garnet huggie hoops",
-     "shop": "SkyStoneCollectives on Etsy",
+     "category": "Jewelry",
+     "vibe": [
+      "boho",
+      "city"
+     ],
+     "name": "Garnet Huggie Hoops",
+     "brand": "SkyStoneCollectives",
+     "shop": "Etsy",
+     "color": "Gold and garnet",
      "price": 48.75,
      "was": 65,
+     "cart": null,
      "why": "Gold-plated silver with garnet-colored cubic zirconia.",
      "fit": "12 mm across.",
      "url": "https://www.etsy.com/listing/1343110063/garnet-huggie-hoop-earrings-14k-gold",
-     "color": "#a5122c",
-     "trim": "#a5122c"
+     "image": "https://i.etsystatic.com/10694471/r/il/c6d5d3/5826050105/il_1080xN.5826050105_t1xn.jpg"
+    },
+    {
+     "id": "2026-12-28-gemstone-drops",
+     "category": "Jewelry",
+     "vibe": [
+      "boho"
+     ],
+     "name": "Gemstone Organic Drop Earrings",
+     "brand": "By Anthropologie",
+     "shop": "Anthropologie",
+     "color": "Gold",
+     "price": 49.95,
+     "was": 58,
+     "cart": 19.98,
+     "why": "Little chandeliers, like something from an antiques market.",
+     "fit": "",
+     "url": "https://www.anthropologie.com/shop/by-anthropologie-gemstone-organic-drop-earrings2?color=070&type=STANDARD",
+     "image": "https://images.urbndata.com/is/image/Anthropologie/113192090_070_p?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640"
+    },
+    {
+     "id": "2026-12-28-stride-cuffed",
+     "category": "Jeans & pants",
+     "vibe": [
+      "city"
+     ],
+     "name": "High Rise Stride Cuffed Jeans",
+     "brand": "Gap",
+     "shop": "Gap",
+     "color": "Light indigo",
+     "price": 59.99,
+     "was": 89.95,
+     "cart": null,
+     "why": "Light wash, very wide, with a big turned-up cuff.",
+     "fit": "Loose; Gap suggests sizing down for a slimmer fit.",
+     "url": "https://www.gap.com/browse/product.do?pid=740118002",
+     "image": "https://content.gapinc.com/d/mud0261mpnve71lo3qv2k4go6654627t.jpg?TP=GAP2"
     },
     {
      "id": "2026-12-28-plaid-scarf",
-     "shape": "scarf",
-     "name": "Green and orange plaid scarf",
-     "shop": "LEYOOLI on Etsy",
+     "category": "Accessories",
+     "vibe": [
+      "boho"
+     ],
+     "name": "Plaid Fringe Scarf",
+     "brand": "LEYOOLI",
+     "shop": "Etsy",
+     "color": "Green and orange",
      "price": 30.24,
      "was": 33.6,
+     "cart": null,
      "why": "Fluffy brushed plaid with long fringe.",
      "fit": "About 14 by 87 inches.",
      "url": "https://www.etsy.com/listing/4418893279/plaid-mohair-scarf-with-fringe-green",
-     "color": "#c9602f",
-     "trim": "#5c6b2f"
-    },
-    {
-     "id": "2026-12-28-sofia-belt",
-     "shape": "belt",
-     "name": "Sofia leather skinny belt",
-     "shop": "Quince, Espresso Croco",
-     "price": 40,
-     "was": null,
-     "why": "Brown croc-embossed leather with a gold buckle.",
-     "fit": "",
-     "url": "https://www.quince.com/women/sofia-european-leather-skinny-belt?color=espresso-croco&gender=women",
-     "color": "#4a2718",
-     "trim": "#2a130a"
+     "image": "https://i.etsystatic.com/54429969/r/il/f8599b/7527361589/il_1080xN.7527361589_ps8p.jpg"
     }
    ],
    "outfits": [
     {
-     "name": "Everyday oxblood",
-     "note": "Sweater half-tucked, everything else dark and simple.",
+     "name": "Flea market morning",
+     "vibe": [
+      "boho"
+     ],
+     "note": "Striped tank, big cuffs, fluffy collar.",
+     "items": [
+      "2026-12-28-claudelle-tank",
+      "2026-12-28-stride-cuffed",
+      "2026-12-28-barn-jacket",
+      "2026-12-28-tall-riding-boots"
+     ]
+    },
+    {
+     "name": "Gallery opening",
+     "vibe": [
+      "city"
+     ],
+     "note": "Sheer florals, green velvet and one red bag.",
+     "items": [
+      "2026-12-28-mesh-mock-neck",
+      "2026-12-28-colette-velvet",
+      "2026-12-28-dorene-boots",
+      "2026-12-28-mylie-bag"
+     ]
+    },
+    {
+     "name": "Prairie, meet pavement",
+     "vibe": [
+      "boho",
+      "city"
+     ],
+     "note": "The bomber keeps the maxi from getting too sweet.",
+     "items": [
+      "2026-12-28-plaid-petal-maxi",
+      "2026-12-28-west-village-bomber",
+      "2026-12-28-tall-riding-boots",
+      "2026-12-28-gemstone-drops"
+     ]
+    },
+    {
+     "name": "Coffee, then errands",
+     "vibe": [
+      "city"
+     ],
+     "note": "The oxblood knit does all the work.",
      "items": [
       "2026-12-28-alpaca-crew",
       "2026-12-28-bella-jeans",
+      "2026-12-28-spezial-maroon",
+      "2026-12-28-mylie-bag"
+     ]
+    },
+    {
+     "name": "Seventies dinner party",
+     "vibe": [
+      "boho",
+      "city"
+     ],
+     "note": "Velvet on top, pinstripes below.",
+     "items": [
+      "2026-12-28-farley-tunic",
+      "2026-12-28-pinstripe-trousers",
       "2026-12-28-dorene-boots",
-      "2026-12-28-mylie-bag",
       "2026-12-28-garnet-huggies"
      ]
     },
     {
      "name": "Vintage Saturday",
-     "note": "Button the vest and wear it as a top, or layer it over a white tee.",
+     "vibe": [
+      "boho"
+     ],
+     "note": "Wear the vest as a top, or over a white tee.",
      "items": [
       "2026-12-28-ivy-vest",
-      "2026-12-28-stride-cuffed",
+      "2026-12-28-jenna-jeans",
       "2026-12-28-spezial-maroon",
-      "2026-12-28-sofia-belt"
-     ]
-    },
-    {
-     "name": "Dinner out",
-     "note": "Sheer floral against dark denim, with garnets up top.",
-     "items": [
-      "2026-12-28-mesh-mock-neck",
-      "2026-12-28-bella-jeans",
-      "2026-12-28-dorene-boots",
-      "2026-12-28-garnet-huggies",
-      "2026-12-28-mylie-bag"
-     ]
-    },
-    {
-     "name": "Freezing but cute",
-     "note": "Zip the bomber and let the scarf be the loud part.",
-     "items": [
-      "2026-12-28-west-village-bomber",
-      "2026-12-28-plaid-scarf",
-      "2026-12-28-stride-cuffed",
-      "2026-12-28-dorene-boots"
+      "2026-12-28-plaid-scarf"
      ]
     }
    ]
