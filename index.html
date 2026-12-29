@@ -54,12 +54,6 @@ select{min-height:46px;border:1px solid var(--line);background:#fff;padding:0 10
 .o article:nth-child(4n+1),.o article:nth-child(4n){background:var(--accent);color:#fff}
 .o h3{font-size:clamp(26px,3vw,38px)}.o p{margin-top:6px}.o .tot{font-weight:600}.o .q{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;align-items:end;margin-top:auto}
 .o .q .ph{aspect-ratio:auto;height:clamp(150px,19vw,270px)}.o .q .ph:nth-child(2n){height:clamp(120px,15.5vw,220px)}
-.pal{display:flex;margin:28px 0 8px;height:84px}.pal span{flex:1;display:flex;align-items:end;padding:8px 10px;font-size:14px}
-.mk{background:var(--ink);color:#fff;padding:clamp(20px,3vw,40px);margin:36px 0 20px}.mk .h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px}.mk h3{font-size:clamp(26px,3vw,38px)}.mk p{color:var(--mist);margin-top:6px}
-.mk .cta{background:#fff;color:var(--ink)}.mk .q{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(8px,1.4vw,20px);align-items:end}.mk .q .ph{background:#263651}.mk .q button.kp{width:100%;min-height:44px;border:1px solid #4a5c7a;background:none;color:#fff;margin-top:8px}.mk .kp[aria-pressed=true]{background:#fff;color:var(--ink)}.mk .q p{font-size:14px;min-height:2.9em}
-.gr{padding-top:44px}.gr h3{font-size:28px}.gr .g{padding-bottom:40px}.hv{min-height:44px;margin-top:10px;border:1px solid var(--line);background:#fff;padding:0 14px;width:100%}.hv[aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
-.st{background:var(--panel);padding:16px 20px;display:flex;flex-wrap:wrap;gap:6px 32px}
-@media(max-width:760px){.mk .q{grid-template-columns:1fr 1fr}.pal{flex-wrap:wrap;height:auto}.pal span{flex:1 0 25%;height:60px}nav a{padding:0 9px!important;font-size:15px}}
 .emp{padding:56px 0 104px;max-width:46ch}.emp p{margin:12px 0 22px;color:var(--soft)}
 .cta{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--ink);color:#fff;font-weight:500;text-decoration:none;border:0}
 dialog{border:0;padding:0;width:min(980px,94vw);max-height:92vh;color:var(--ink)}dialog::backdrop{background:rgba(14,26,46,.65)}
@@ -71,15 +65,15 @@ footer{background:var(--ink);color:var(--mist);padding:40px 0;font-size:15px}foo
 .moods{display:flex;overflow-x:auto;padding-top:28px}.moods button{flex:0 0 92px}.g{grid-template-columns:1fr 1fr;gap:28px 14px}.g>:nth-child(2n){transform:translateY(28px)}.o{grid-template-columns:minmax(0,1fr);gap:24px}.o .q .ph{height:36vw}.o .q .ph:nth-child(2n){height:30vw}.d{grid-template-columns:minmax(0,1fr)}.d .im{height:80vw;min-height:0}.tag{font-size:15px}.cnt{margin-left:0;width:100%}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
-<header><div class="w"><a class="logo" href="#shop">Fitcheck</a><nav aria-label="Main"><a href="#shop">Shop</a><a href="#outfits">Outfits</a><a href="#capsule">Capsule</a><a href="#saved"><span>Saved <span id="n"></span></span></a><a href="#archive">Archive</a></nav></div></header>
+<header><div class="w"><a class="logo" href="#shop">Fitcheck</a><nav aria-label="Main"><a href="#shop">Shop</a><a href="#outfits">Outfits</a><a href="#saved"><span>Saved <span id="n"></span></span></a><a href="#archive">Archive</a></nav></div></header>
 <main id="v"><div class="w"><div class="emp">Loading the finds…</div></div></main>
 <dialog id="dlg" aria-labelledby="dt"></dialog>
 <footer><div class="w"><p id="when"></p><p>A personal edit. Every photo is loaded from the shop or listing that sells the piece and belongs to them; every link goes straight there. Not affiliated with any brand, and nothing here earns a commission.</p><p>Prices are from the day a piece was found. In-cart prices are estimates from the sale each shop advertised that day. Sale pieces may be final sale, and secondhand pieces are single listings that can sell at any moment.</p></div></footer>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
-const m=n=>"$"+Number(n).toFixed(2).replace(".00",""),ok=u=>/^https:\/\//.test(u||""),STEP=28,CAP=110;
+const m=n=>"$"+Number(n).toFixed(2).replace(".00",""),ok=u=>/^https:\/\//.test(u||""),STEP=28,CAP=120;
 const day=(s,y=1)=>new Date(s+"T12:00:00").toLocaleDateString("en-US",{month:"long",day:"numeric",...(y?{year:"numeric"}:{})});
-let B=[],all={},live=[],S=[],W=[],CP=null,look={},keep={},lim=STEP;try{W=JSON.parse(localStorage.getItem("fitcheck-have"))||[]}catch(e){}const f={vibe:"all",src:"all",cat:"",mood:"",price:"",sort:""};
+let B=[],all={},live=[],S=[],lim=STEP;const f={vibe:"all",src:"all",cat:"",mood:"",price:"",sort:""};
 try{S=JSON.parse(localStorage.getItem("fitcheck-saved"))||[]}catch(e){}
 const eff=x=>x.cart||x.price,shp=x=>x.vibe?.length>1?"mix":x.vibe?.[0]==="city"?"city":"boho";
 const img=(x,l="lazy")=>ok(x.image)?`<img src="${esc(x.image)}" alt="${esc(x.name+", "+x.color)}" loading="${l}" data-n="${esc(x.name)}">`:`<span class="no">${esc(x.name)}</span>`;
@@ -100,33 +94,15 @@ return `<section class="hero"><div class="w"><div class="top"><h1>Boho, with a c
 <div class="w"><div class="moods" role="group" aria-label="Mood">${moods.map(([k,,x])=>`<button ${P("mood",k)}><span>${img(x)}</span>${esc(k)}</button>`).join("")}</div>
 <div class="bar"><div class="seg" role="group" aria-label="Vibe">${[["all","All"],["boho","Boho"],["city","City"]].map(([v,t])=>`<button ${P("vibe",v)}>${t}</button>`).join("")}</div><div class="seg" role="group" aria-label="New or secondhand">${[["all","Everything"],["new","New"],["used","Secondhand"]].map(([v,t])=>`<button ${P("src",v)}>${t}</button>`).join("")}</div>${sel("cat","Category",[["","All categories"],...cats.map(c=>[c,c])])}${sel("price","Price",[["","Any price"],["30","Under $30"],["50","Under $50"],["100","Under $100"]])}${sel("sort","Sort",[["","Featured"],["low","Price, low to high"],["high","Price, high to low"]])}<span class="cnt" id="cnt" role="status"></span></div><div id="res"></div></div>`},
 outfits(){return `<div class="w">${hd("Get dressed","Whole outfits from what's in the shop. Tap any piece to see it.")}<div class="o">${B[0].outfits.map(o=>{const p=o.items.map(i=>all[i]).filter(x=>x&&!x.gone);return p.length<3?"":`<article><div><h3>${esc(o.name)}</h3><p>${esc(o.note)}</p><p class="tot">About ${m(p.reduce((s,x)=>s+eff(x),0))} for all ${p.length}</p></div><div class="q">${p.map(x=>ph(x)).join("")}</div></article>`}).join("")}</div></div>`},
-capsule(){const c=CP;if(!c)return `<div class="w"><div class="emp"><h2 class="s">No capsule yet</h2></div></div>`;const lt=h=>parseInt(h.slice(1,3),16)*.3+parseInt(h.slice(3,5),16)*.59+parseInt(h.slice(5,7),16)*.11>140;
-return `<div class="w">${hd(esc(c.title),esc(c.note))}<div class="pal">${c.palette.filter(p=>/^#[0-9a-f]{6}$/i.test(p[1])).map(p=>`<span style="background:${p[1]};color:${lt(p[1])?"#0e1a2e":"#fff"}">${esc(p[0])}</span>`).join("")}</div>
-<section class="mk"><div class="h"><div><h3>What to wear</h3><p>${looks()} base outfits from ${caps().length} pieces, before you swap jackets and shoes.</p></div><button class="cta" id="shuf">Shuffle outfit</button></div><div class="q" id="mk"></div></section>
-<div class="st" id="st"></div>
-<section class="gr"><h3>Start with these ${c.start.length}</h3>${grid2(c.start)}</section>${c.groups.map(g=>{const a=g.items.filter(i=>!c.start.includes(i));return a.length?`<section class="gr"><h3>${esc(g.name)}</h3>${grid2(a)}</section>`:""}).join("")}</div>`},
 saved(){const a=S.map(i=>all[i]).filter(Boolean);return `<div class="w">${a.length?hd("Your keepers",`Saved in this browser. <button class="x" id="copy">Copy list</button> <span id="out" role="status"></span>`)+grid(a):`<div class="emp"><h2 class="s">Nothing saved yet</h2><p>Tap a heart and the piece will wait for you here.</p><a class="cta" href="#shop">Back to the shop</a></div>`}</div>`},
 archive(){const L=new Set(live.map(x=>x.id)),a=B.flatMap(b=>b.items.filter(x=>!L.has(x.id)));return `<div class="w">${a.length?hd("The archive","Older finds and sold pieces. Prices are from the day they were found.")+grid(a):`<div class="emp"><h2 class="s">The archive is empty for now</h2><p>Pieces move here as newer finds arrive, or when they sell.</p><a class="cta" href="#shop">Back to the shop</a></div>`}</div>`}};
-const caps=()=>CP.groups.flatMap(g=>g.items).filter(i=>all[i]),role=k=>(CP.groups.find(g=>g.role===k)?.items||[]).filter(i=>all[i]);
-const bad=(a,b)=>(CP.avoid||[]).some(p=>p.includes(a)&&p.includes(b)),looks=()=>role("top").flatMap(t=>role("bottom").filter(b=>!bad(t,b))).length+role("dress").length;
-const grid2=a=>`<div class="g">${a.map(i=>all[i]).filter(Boolean).map(x=>card(x).replace("</article>",`${x.gone&&!W.includes(x.id)?'<p class="br">Sold. A swap is on the way.</p>':""}<button class="hv" data-h="${esc(x.id)}" aria-pressed="${W.includes(x.id)}">${W.includes(x.id)?"In my closet":"I have this"}</button></article>`)).join("")}</div>`;
-const pick=a=>a[Math.floor(Math.random()*a.length)];
-const mix=()=>{const k=new Set(Object.keys(keep).filter(r=>keep[r]&&look[r])),n={};k.forEach(r=>n[r]=look[r]);
- if(!n.dress&&!n.top&&!n.bottom&&role("dress").length&&Math.random()<.18)n.dress=pick(role("dress"));
- if(!n.dress){n.top=n.top||pick(role("top").filter(t=>!n.bottom||!bad(t,n.bottom)));n.bottom=n.bottom||pick(role("bottom").filter(b=>!bad(n.top,b)))}else n.extra=n.extra||pick(role("extra"));
- n.layer=n.layer||pick(role("layer"));n.shoes=n.shoes||pick(role("shoes"));look=n;keep=Object.fromEntries([...k].map(r=>[r,1]))};
-const drawMix=()=>{$("mk").innerHTML=["dress","top","bottom","layer","shoes","extra"].filter(r=>look[r]).map(r=>{const x=all[look[r]];return `<div>${ph(x)}<p>${esc(x.name)}</p><button class="kp" data-kp="${r}" aria-pressed="${!!keep[r]}" aria-label="Keep ${esc(x.name)}">${keep[r]?"Kept":"Keep"}</button></div>`}).join("")};
-const stat=()=>{const a=caps(),h=a.filter(i=>W.includes(i)),l=a.filter(i=>!W.includes(i)&&!all[i].gone);$("st").innerHTML=`<span><strong>${h.length} of ${a.length}</strong> in your closet</span><span>About <strong>${m(l.reduce((s,i)=>s+eff(all[i]),0))}</strong> for the rest</span><span>Tap "I have this" for anything you already own, even a close match.</span>`};
 const route=()=>{const k=location.hash.slice(1);return V[k]?k:"shop"},count=()=>{$("n").textContent=S.length?`(${S.length})`:""};
-const show=()=>{const r=route();document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+r?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));$("v").innerHTML=V[r]();if(r==="shop")res();if(r==="capsule"&&CP){if(!look.shoes)mix();drawMix();stat()}count()};
+const show=()=>{const r=route();document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+r?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));$("v").innerHTML=V[r]();if(r==="shop")res();count()};
 const open=id=>{const x=all[id];if(!x)return;const on=S.includes(id),sh=esc(x.shop.split(",")[0]);$("dlg").innerHTML=`<div class="d"><div class="im"><div class="${shp(x)}">${img(x)}</div></div><div class="tx"><button class="x" id="cl">Close</button><p class="br">${esc(x.brand)}${x.brand===x.shop?"":", on "+sh}</p><h2 id="dt">${esc(x.name)}</h2><p>${esc(x.color)}</p><p class="pr">${m(x.price)} ${x.was?`<s>${m(x.was)}</s>`:""}</p>${x.cart?`<p class="n">About ${m(x.cart)} after the extra sale discount in cart.</p>`:""}${x.used?`<p class="n u">${x.gone?"This one has sold.":"Secondhand, and probably the only one. Check the listing for size and condition."}</p>`:""}<p>${esc(x.why)}</p>${x.fit?`<p><strong>Fit:</strong> ${esc(x.fit)}</p>`:""}${ok(x.url)?`<a class="cta" href="${esc(x.url)}" target="_blank" rel="noopener">See it on ${sh}</a>`:""}<button class="sv" data-s="${esc(id)}" aria-pressed="${on}">${on?"Saved":"Save"}</button></div></div>`;if(!$("dlg").open)$("dlg").showModal()};
 document.addEventListener("click",async e=>{const t=e.target,s=t.closest("[data-s]"),o=t.closest("[data-o]"),q=t.closest("[data-f]");
  if(s){const i=s.dataset.s;S=S.includes(i)?S.filter(y=>y!==i):[...S,i];try{localStorage.setItem("fitcheck-saved",JSON.stringify(S))}catch(_){}
   document.querySelectorAll("[data-s]").forEach(b=>{if(b.dataset.s!==i)return;b.setAttribute("aria-pressed",S.includes(i));if(b.classList.contains("sv"))b.textContent=S.includes(i)?"Saved":"Save"});count();if(route()==="saved")show()}
  else if(o)open(o.dataset.o);else if(q){const k=q.dataset.f;f[k]=k==="mood"&&f.mood===q.dataset.v?"":q.dataset.v;lim=STEP;res()}
- else if(t.id==="shuf"){mix();drawMix()}
- else if(t.dataset.kp){keep[t.dataset.kp]=!keep[t.dataset.kp];drawMix()}
- else if(t.dataset.h){const i=t.dataset.h;W=W.includes(i)?W.filter(y=>y!==i):[...W,i];try{localStorage.setItem("fitcheck-have",JSON.stringify(W))}catch(_){}t.setAttribute("aria-pressed",W.includes(i));t.textContent=W.includes(i)?"In my closet":"I have this";stat()}
  else if(t.id==="more"){lim+=STEP;const y=scrollY;res();scrollTo(0,y)}
  else if(t.id==="clr"){Object.assign(f,{vibe:"all",src:"all",cat:"",mood:"",price:""});lim=STEP;show()}
  else if(t.id==="cl"||t.id==="dlg")$("dlg").close();
@@ -134,5 +110,5 @@ document.addEventListener("click",async e=>{const t=e.target,s=t.closest("[data-
 document.addEventListener("change",e=>{const k=e.target.dataset.k;if(k){f[k]=e.target.value;lim=STEP;res()}});
 document.addEventListener("error",e=>{const i=e.target;if(i.tagName==="IMG"&&i.dataset.n){const s=document.createElement("span");s.className="no";s.textContent=i.dataset.n;i.replaceWith(s)}},true);
 addEventListener("hashchange",()=>{show();scrollTo(0,0)});
-fetch("finds.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{CP=d.capsule||null;B=d.batches.sort((a,b)=>b.date.localeCompare(a.date));B.forEach(b=>b.items.forEach(x=>all[x.id]=x));live=B.flatMap(b=>b.items.filter(x=>!x.gone)).slice(0,CAP);$("when").textContent="Last updated "+day(B[0].date)+".";show()}).catch(()=>{$("v").innerHTML='<div class="w"><div class="emp">The finds did not load. Try refreshing the page.</div></div>'});
+fetch("finds.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{B=d.batches.sort((a,b)=>b.date.localeCompare(a.date));B.forEach(b=>b.items.forEach(x=>all[x.id]=x));live=B.flatMap(b=>b.items.filter(x=>!x.gone)).slice(0,CAP);$("when").textContent="Last updated "+day(B[0].date)+".";show()}).catch(()=>{$("v").innerHTML='<div class="w"><div class="emp">The finds did not load. Try refreshing the page.</div></div>'});
 }</script></body></html>
