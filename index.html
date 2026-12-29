@@ -1,100 +1,115 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Fitcheck finds</title>
-<meta name="description" content="Boho with a city streak. New clothes, shoes and accessories every week, with outfits already put together.">
+<meta name="description" content="Boho with a city streak: new and secondhand clothes, shoes and accessories, refreshed every week, with outfits already put together.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Marcellus&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Familjen+Grotesk:wght@400;500;700&display=swap">
 <style>
-:root{color-scheme:light;--ink:#241318;--soft:#6e5a60;--wine:#6b1329;--line:#e4dadd;--tile:#f3eeef;--olive:#3f4a26}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif}
-h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
-p{margin:0}img{display:block;width:100%;height:100%;object-fit:cover}
-button,select{font:500 15px Figtree,system-ui,sans-serif;color:inherit;cursor:pointer}
-a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #b98a3a;outline-offset:2px}
-.w{max-width:1360px;margin:auto;padding:0 max(16px,3vw)}
-header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
-header .w{display:flex;align-items:center;gap:8px 28px;min-height:64px;flex-wrap:wrap}
-.logo{font:26px Marcellus,Georgia,serif;color:var(--wine);text-decoration:none;margin-right:auto}
-nav{display:flex;gap:4px}nav a{color:inherit;text-decoration:none;padding:10px 12px;font-weight:500;border-bottom:2px solid transparent}
-nav a[aria-current]{border-color:var(--wine);color:var(--wine)}
-.hero{background:var(--wine);color:#fff}
-.hero .w{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(24px,4vw,48px)}
-.hero h1{font-size:clamp(40px,5.6vw,72px)}.hero p{margin:16px 0 24px;font-size:18px;color:#f6dfe4;max-width:36ch}
-.cta{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:#fff;color:var(--wine);font-weight:600;text-decoration:none;border:0;border-radius:2px}
-.col{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:8px;height:clamp(300px,42vw,540px)}
-.col button{border:0;padding:0;background:#83263d;overflow:hidden}.col button:first-child{grid-row:span 2}
-.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:28px 0 18px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:3px;scrollbar-width:none}
-.chips button{flex:none;min-height:44px;padding:0 16px;border:1px solid var(--line);background:#fff;border-radius:22px}
-.chips button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
-.bar select{min-height:44px;border:1px solid var(--line);background:#fff;padding:0 12px;border-radius:2px;font-size:16px;margin-left:auto}
-.hd{padding-top:40px}.hd h2{font-size:clamp(30px,4vw,44px)}.hd p{color:var(--soft);margin-top:8px}
-.g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 16px;padding-bottom:64px}
+:root{color-scheme:light;--ink:#2b0f1d;--soft:#74525f;--plum:#451330;--rose:#f6dfe2;--gold:#f0aa2a;--moss:#4d5a2b;--line:#e3c8ce}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.45 "Familjen Grotesk",system-ui,sans-serif}
+h1,h2,h3{font-family:Caprasimo,Georgia,serif;font-weight:400;line-height:1.02;margin:0;text-wrap:balance}p{margin:0}
+img{display:block;width:100%;height:100%;object-fit:cover}
+button,select{font:500 16px "Familjen Grotesk",system-ui,sans-serif;color:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.w{max-width:1400px;margin:auto;padding:0 max(16px,3vw)}
+header{position:sticky;top:0;z-index:5;background:var(--plum);color:#fff}
+header .w{display:flex;align-items:center;gap:4px 24px;min-height:68px;flex-wrap:wrap}
+.logo{font:30px Caprasimo,Georgia,serif;color:var(--gold);text-decoration:none;margin-right:auto}
+nav{display:flex;gap:2px}nav a{color:#fff;text-decoration:none;min-height:44px;display:flex;align-items:center;padding:0 16px;border-radius:22px 22px 0 0}
+nav a[aria-current]{background:#fff;color:var(--plum);font-weight:700}
+/* shapes: arch = boho, square = city, half arch = both */
+.boho{border-radius:50% 50% 0 0/36% 36% 0 0}.city{border-radius:0}.mix{border-radius:62% 0 0 0/40% 0 0 0}
+.hero{background:var(--plum);color:#fff;overflow:hidden}
+.hero .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;padding-top:clamp(24px,4vw,48px)}
+.hero h1{font-size:clamp(46px,8vw,112px);max-width:9.5em}.hero p{max-width:34ch;font-size:19px;color:#f3d6de;padding-bottom:10px}
+.sky{display:grid;grid-template-columns:repeat(7,1fr);gap:clamp(4px,.8vw,12px);align-items:end;height:clamp(250px,34vw,500px);margin-top:28px}
+.sky button{border:0;padding:0;overflow:hidden;background:#6b2a4d;height:var(--h)}
+.key{background:var(--rose)}.key .w{display:flex;flex-wrap:wrap;gap:10px 32px;padding-block:14px;align-items:center}
+.key span{display:inline-flex;gap:10px;align-items:center}.key i{width:20px;height:28px;background:var(--plum);display:block}
+.moods{display:grid;grid-template-columns:repeat(8,1fr);gap:12px;padding:40px 0 8px}
+.moods button{border:0;background:none;padding:0;text-align:center}.moods span{display:block;aspect-ratio:4/5;overflow:hidden;border-radius:999px 999px 0 0;background:var(--rose);margin-bottom:8px;border:4px solid transparent}
+.moods [aria-pressed=true] span{border-color:var(--gold)}.moods [aria-pressed=true]{font-weight:700}
+h2.s{font-size:clamp(32px,4.6vw,56px)}
+.bar{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:32px 0 10px}
+.seg{display:inline-flex;border:2px solid var(--ink)}.seg button{border:0;background:none;min-height:44px;padding:0 16px}.seg button+button{border-left:2px solid var(--ink)}.seg [aria-pressed=true]{background:var(--ink);color:#fff}
+select{min-height:48px;border:2px solid var(--ink);background:#fff;padding:0 10px;border-radius:0;max-width:100%}
+.cnt{color:var(--soft);margin-left:auto}
+.g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px clamp(12px,2vw,28px);padding:20px 0 80px}
+@media(min-width:1001px){.g>:nth-child(4n+2),.g>:nth-child(4n){transform:translateY(44px)}}
 @media(max-width:1000px){.g{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.it{position:relative}.ph{display:block;width:100%;aspect-ratio:4/5;background:var(--tile);border:0;padding:0;overflow:hidden;position:relative}
-.ph img{transition:transform .5s}.ph:hover img{transform:scale(1.03)}
-.no{display:grid;place-items:center;height:100%;padding:16px;font:20px Marcellus,serif;color:var(--soft);text-align:center}
-.hrt{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;display:grid;place-items:center}
-.hrt svg{width:22px;fill:none;stroke:var(--wine);stroke-width:1.8}.hrt[aria-pressed=true] svg{fill:var(--wine)}
-.br{font-size:14px;color:var(--soft);margin-top:10px}.nm{font-weight:500}.pr s{color:var(--soft)}.pr b{color:var(--wine);font-weight:600}.pr{font-size:15px}
-.o{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 24px;padding:28px 0 64px}
-.o .q{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:14px}.o .ph{aspect-ratio:4/5}
-.o h3{font-size:24px}.o p{color:var(--soft);margin-top:4px}.o .tot{color:var(--ink);font-weight:500}
-@media(max-width:1000px){.o{grid-template-columns:1fr 1fr}}
-@media(max-width:700px){.hero .w{grid-template-columns:minmax(0,1fr)}.g{grid-template-columns:1fr 1fr;gap:24px 10px}.o{grid-template-columns:minmax(0,1fr)}.bar select{margin-left:0}header .w{padding-top:8px}nav{width:100%;overflow-x:auto}nav a:first-child{padding-left:0}.col{height:88vw}}
-.emp{padding:48px 0 96px;max-width:46ch}.emp p{margin:10px 0 20px;color:var(--soft)}
-.wine{background:var(--wine);color:#fff}
-dialog{border:0;padding:0;width:min(960px,94vw);max-height:92vh;color:var(--ink)}dialog::backdrop{background:rgba(36,19,24,.6)}
-.d{display:grid;grid-template-columns:1fr 1fr}.d .im{background:var(--tile);aspect-ratio:4/5}.d .tx{padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;gap:12px}
-.d h2{font-size:32px}.d .pr{font-size:20px}.d .cart{background:var(--tile);padding:10px 14px}.d .cta{justify-content:center;margin-top:8px}
-.d .sv{min-height:48px;background:#fff;border:1px solid var(--ink);border-radius:2px}.x{align-self:end;border:0;background:none;min-height:44px;padding:0 4px;text-decoration:underline}
-@media(max-width:700px){.d{grid-template-columns:minmax(0,1fr)}.d .im{aspect-ratio:1}.d .im img{object-position:top}}
-footer{background:var(--olive);color:#f0f2e6;padding:36px 0;font-size:14px}footer p{max-width:75ch;margin-bottom:8px}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.it{position:relative}.ph{display:block;width:100%;aspect-ratio:3/4;background:var(--rose);border:0;padding:0;overflow:hidden}
+.ph img{transition:transform .6s}.ph:hover img{transform:scale(1.04)}
+.fr{position:relative}.tag{position:absolute;left:-6px;bottom:14px;background:#fff;color:var(--ink);font-weight:700;padding:6px 14px 6px 28px;clip-path:polygon(14px 0,100% 0,100% 100%,14px 100%,0 50%);pointer-events:none;line-height:1.2}
+.tag::before{content:"";position:absolute;left:13px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--plum)}
+.tag.u{background:var(--gold)}
+.hrt{position:absolute;right:6px;bottom:8px;width:44px;height:44px;border:0;border-radius:50%;background:#fff;display:grid;place-items:center}
+.hrt svg{width:22px;fill:none;stroke:var(--plum);stroke-width:2}.hrt[aria-pressed=true]{background:var(--plum)}.hrt[aria-pressed=true] svg{fill:var(--gold);stroke:var(--gold)}
+.nm{font-weight:700;margin-top:12px;line-height:1.25}.br{color:var(--soft);font-size:15px}
+.no{display:grid;place-items:center;height:100%;padding:18px;text-align:center;font:20px Caprasimo,serif;color:var(--plum)}
+.more{display:block;margin:0 auto 88px;min-height:56px;padding:0 36px;border:0;background:var(--plum);color:#fff;border-radius:28px 28px 0 0;font-weight:700}
+.hd{padding:44px 0 8px}.hd p{color:var(--soft);margin-top:10px}
+.o{display:grid;gap:56px;padding:28px 0 80px;grid-template-columns:1fr 1fr}
+.o article{background:var(--rose);padding:clamp(16px,2.4vw,32px) clamp(16px,2.4vw,32px) 0;display:flex;flex-direction:column;gap:20px}
+.o article:nth-child(4n+1),.o article:nth-child(4n){background:var(--plum);color:#fff}
+.o h3{font-size:clamp(26px,3vw,38px)}.o p{margin-top:6px}.o .tot{font-weight:700}.o .q{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;align-items:end;margin-top:auto}
+.o .q .ph{aspect-ratio:auto;height:clamp(150px,19vw,270px)}.o .q .ph:nth-child(2n){height:clamp(120px,15.5vw,220px)}
+.emp{padding:56px 0 104px;max-width:46ch}.emp p{margin:12px 0 22px;color:var(--soft)}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--plum);color:#fff;font-weight:700;text-decoration:none;border:0}
+dialog{border:0;padding:0;width:min(980px,94vw);max-height:92vh;color:var(--ink)}dialog::backdrop{background:rgba(43,15,29,.72)}
+.d{display:grid;grid-template-columns:1fr 1fr}.d .im{background:var(--rose);padding:24px 24px 0;min-height:420px}.d .im>div{overflow:hidden;height:100%}.d .tx{padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;gap:14px}
+.d h2{font-size:36px}.d .pr{font-size:22px;font-weight:700}.d s{font-weight:400;color:var(--soft)}.d .n{background:var(--rose);padding:10px 14px}.d .n.u{background:var(--gold)}
+.sv{min-height:50px;background:#fff;border:2px solid var(--ink);font-weight:700}.x{align-self:end;border:0;background:none;min-height:44px;padding:0 4px;text-decoration:underline}
+footer{background:var(--moss);color:#fff;padding:40px 0;font-size:15px}footer p{max-width:78ch;margin-bottom:8px}
+@media(max-width:760px){header .w{padding-top:8px}nav{width:100%}nav a{padding:0 12px}.sky{grid-template-columns:repeat(5,1fr);height:62vw}.sky button:nth-child(n+6){display:none}
+.moods{display:flex;overflow-x:auto;padding-top:28px}.moods button{flex:0 0 92px}.g{grid-template-columns:1fr 1fr;gap:28px 14px}.g>:nth-child(2n){transform:translateY(28px)}.o{grid-template-columns:minmax(0,1fr);gap:24px}.o .q .ph{height:36vw}.o .q .ph:nth-child(2n){height:30vw}.d{grid-template-columns:minmax(0,1fr)}.d .im{height:80vw;min-height:0}.tag{font-size:15px}.cnt{margin-left:0;width:100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
-<header><div class="w"><a class="logo" href="#shop">Fitcheck</a><nav aria-label="Main"><a href="#shop">Shop</a><a href="#outfits">Outfits</a><a href="#saved">Saved <span id="n"></span></a><a href="#archive">Archive</a></nav></div></header>
+<header><div class="w"><a class="logo" href="#shop">Fitcheck</a><nav aria-label="Main"><a href="#shop">Shop</a><a href="#outfits">Outfits</a><a href="#saved"><span>Saved <span id="n"></span></span></a><a href="#archive">Archive</a></nav></div></header>
 <main id="v"><div class="w"><div class="emp">Loading the finds…</div></div></main>
 <dialog id="dlg" aria-labelledby="dt"></dialog>
-<footer><div class="w"><p id="when"></p><p>A personal edit. Every photo is loaded from the shop that sells the piece and belongs to that shop; every link goes straight there. Not affiliated with any brand, and nothing here earns a commission.</p><p>Prices are from the day each batch was found. "In cart" prices are estimates from the sale each shop advertised that day. Some sale pieces may be final sale, so check the return terms before buying.</p></div></footer>
+<footer><div class="w"><p id="when"></p><p>A personal edit. Every photo is loaded from the shop or listing that sells the piece and belongs to them; every link goes straight there. Not affiliated with any brand, and nothing here earns a commission.</p><p>Prices are from the day a piece was found. In-cart prices are estimates from the sale each shop advertised that day. Sale pieces may be final sale, and secondhand pieces are single listings that can sell at any moment.</p></div></footer>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
-const m=n=>"$"+Number(n).toFixed(2).replace(".00",""),ok=u=>/^https:\/\//.test(u||"");
-const day=s=>new Date(s+"T12:00:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"});
-let B=[],all={},f={cat:"All",vibe:"all",sort:"new"},S=[];
+const m=n=>"$"+Number(n).toFixed(2).replace(".00",""),ok=u=>/^https:\/\//.test(u||""),STEP=28,KEEP=3;
+const day=(s,y=1)=>new Date(s+"T12:00:00").toLocaleDateString("en-US",{month:"long",day:"numeric",...(y?{year:"numeric"}:{})});
+let B=[],all={},live=[],S=[],lim=STEP;const f={vibe:"all",src:"all",cat:"",mood:"",price:"",sort:""};
 try{S=JSON.parse(localStorage.getItem("fitcheck-saved"))||[]}catch(e){}
-const eff=x=>x.cart||x.price;
-const img=x=>ok(x.image)?`<img src="${esc(x.image)}" alt="${esc(x.name+", "+x.color)}" loading="lazy" data-n="${esc(x.name)}">`:`<span class="no">${esc(x.name)}</span>`;
-const price=x=>`<p class="pr">${x.was?`<b>${m(x.price)}</b> <s>${m(x.was)}</s>`:m(x.price)}${x.cart?`<br>About ${m(x.cart)} in cart`:""}</p>`;
+const eff=x=>x.cart||x.price,shp=x=>x.vibe?.length>1?"mix":x.vibe?.[0]==="city"?"city":"boho";
+const img=(x,l="lazy")=>ok(x.image)?`<img src="${esc(x.image)}" alt="${esc(x.name+", "+x.color)}" loading="${l}" data-n="${esc(x.name)}">`:`<span class="no">${esc(x.name)}</span>`;
+const ph=(x,c="ph")=>`<button class="${c} ${shp(x)}" data-o="${esc(x.id)}" aria-label="View ${esc(x.name)}">${img(x)}</button>`;
 const heart=x=>`<button class="hrt" data-s="${esc(x.id)}" aria-pressed="${S.includes(x.id)}" aria-label="Save ${esc(x.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S3.5 15.4 3.5 9.2A4.7 4.7 0 0 1 12 6.6a4.7 4.7 0 0 1 8.5 2.6c0 6.2-8.5 11.3-8.5 11.3z"/></svg></button>`;
-const card=x=>`<article class="it"><button class="ph" data-o="${esc(x.id)}" aria-label="View ${esc(x.name)}">${img(x)}</button>${heart(x)}<p class="br">${esc(x.brand)}</p><p class="nm">${esc(x.name)}</p>${price(x)}</article>`;
-const grid=a=>`<div class="g">${a.map(card).join("")}</div>`;
-const hd=(t,p)=>`<div class="hd"><h2>${t}</h2><p>${p}</p></div>`;
-const list=()=>{let a=B[0].items.filter(x=>(f.cat==="All"||x.category===f.cat)&&(f.vibe==="all"||x.vibe.includes(f.vibe)));
- if(f.sort==="low")a=[...a].sort((p,q)=>eff(p)-eff(q));if(f.sort==="high")a=[...a].sort((p,q)=>eff(q)-eff(p));return a};
-const pressed=(k,v)=>`data-f="${k}" data-v="${esc(v)}" aria-pressed="${f[k]===v}"`;
-const shopGrid=()=>{const a=list();$("res").innerHTML=a.length?grid(a):`<div class="emp"><h3>Nothing matches that mix this week</h3><p>Try another category or switch the vibe back to All.</p></div>`;document.querySelectorAll("[data-f]").forEach(b=>b.setAttribute("aria-pressed",f[b.dataset.f]===b.dataset.v))};
+const card=x=>`<article class="it"><div class="fr">${ph(x)}<span class="tag${x.used?" u":""}">${x.cart?"~":""}${m(eff(x))}</span>${heart(x)}</div><p class="nm">${esc(x.name)}</p><p class="br">${esc(x.brand)}${x.used?`, secondhand on ${esc(x.shop.split(",")[0])}`:""}</p></article>`;
+const grid=a=>`<div class="g">${a.map(card).join("")}</div>`,hd=(t,p)=>`<div class="hd"><h2 class="s">${t}</h2><p>${p}</p></div>`;
+const list=()=>{const a=live.filter(x=>(f.vibe==="all"||x.vibe.includes(f.vibe))&&(f.src==="all"||!!x.used===(f.src==="used"))&&(!f.cat||x.category===f.cat)&&(!f.mood||(x.mood||[]).includes(f.mood))&&(!f.price||eff(x)<+f.price));
+ return f.sort==="low"?a.sort((p,q)=>eff(p)-eff(q)):f.sort==="high"?a.sort((p,q)=>eff(q)-eff(p)):a};
+const P=(k,v)=>`data-f="${k}" data-v="${esc(v)}" aria-pressed="${f[k]===v}"`;
+const res=()=>{const a=list();$("cnt").textContent=a.length===1?"1 piece":a.length+" pieces";$("res").innerHTML=a.length?grid(a.slice(0,lim))+(a.length>lim?`<button class="more" id="more">Show ${Math.min(STEP,a.length-lim)} more</button>`:""):`<div class="emp"><h3>Nothing in that mix right now</h3><p>Loosen one filter and look again.</p><button class="cta" id="clr">Clear filters</button></div>`;document.querySelectorAll("[data-f]").forEach(b=>b.setAttribute("aria-pressed",f[b.dataset.f]===b.dataset.v))};
+const H=["78%","100%","66%","90%","72%","96%","60%"];
+const sel=(k,l,o)=>`<select data-k="${k}" id="s-${k}" aria-label="${l}">${o.map(([v,t])=>`<option value="${esc(v)}"${f[k]===v?" selected":""}>${esc(t)}</option>`).join("")}</select>`;
 const V={
-shop(){const b=B[0],cats=["All",...new Set(b.items.map(x=>x.category))],h=b.items.slice(0,5);
-return `<section class="hero"><div class="w"><div><h1>Boho with a city streak</h1><p>Velvet, lace and worn-in denim, plus boots that can handle a sidewalk. ${b.items.length} new pieces for ${day(b.date).replace(/, \d+$/,"")}.</p><a class="cta" href="#outfits">See the outfits</a></div><div class="col">${h.map(x=>`<button data-o="${esc(x.id)}" aria-label="View ${esc(x.name)}">${img(x)}</button>`).join("")}</div></div></section>
-<div class="w"><div class="bar"><div class="chips" role="group" aria-label="Vibe">${[["all","All vibes"],["boho","Boho"],["city","City"]].map(([k,t])=>`<button ${pressed("vibe",k)}>${t}</button>`).join("")}</div><div class="chips" role="group" aria-label="Category">${cats.map(c=>`<button ${pressed("cat",c)}>${esc(c)}</button>`).join("")}</div><select id="sort" aria-label="Sort"><option value="new">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option></select></div><div id="res"></div></div>`},
-outfits(){const b=B[0];return `<div class="w">${hd("Outfits, already put together","Every piece is in this week's shop. Tap one to see it.")}<div class="o">${b.outfits.map(o=>{const p=o.items.map(i=>all[i]).filter(Boolean);return `<article><div class="q">${p.slice(0,4).map(x=>`<button class="ph" data-o="${esc(x.id)}" aria-label="View ${esc(x.name)}">${img(x)}</button>`).join("")}</div><h3>${esc(o.name)}</h3><p>${esc(o.note)}</p><p class="tot">About ${m(p.reduce((s,x)=>s+eff(x),0))} for all ${p.length}</p></article>`}).join("")}</div></div>`},
-saved(){const a=S.map(i=>all[i]).filter(Boolean);return `<div class="w">${a.length?hd("Saved",`Kept in this browser. <button class="x" id="copy">Copy list</button> <span id="out" role="status"></span>`)+"<br>"+grid(a):`<div class="emp"><h2>No saved pieces yet</h2><p>Tap the heart on anything you like and it will wait for you here.</p><a class="cta wine" href="#shop">Back to the shop</a></div>`}</div>`},
-archive(){return `<div class="w">${B.length>1?B.slice(1).map(b=>hd(day(b.date),"Prices are from that week, and some pieces may be gone.")+"<br>"+grid(b.items)).join(""):`<div class="emp"><h2>The archive starts next week</h2><p>When a new batch arrives, this one moves here.</p><a class="cta wine" href="#shop">Back to the shop</a></div>`}</div>`}};
-const route=()=>{const k=location.hash.slice(1);return V[k]?k:"shop"};
-const count=()=>{$("n").textContent=S.length?`(${S.length})`:""};
-const show=()=>{const r=route();document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+r?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));$("v").innerHTML=V[r]();if(r==="shop"){$("sort").value=f.sort;shopGrid()}count()};
-const open=id=>{const x=all[id];if(!x)return;const on=S.includes(id);$("dlg").innerHTML=`<div class="d"><div class="im">${img(x)}</div><div class="tx"><button class="x" id="cl">Close</button><p class="br">${esc(x.brand)}${x.brand===x.shop?"":", sold at "+esc(x.shop)}</p><h2 id="dt">${esc(x.name)}</h2><p>${esc(x.color)}</p><p class="pr">${x.was?`<b>${m(x.price)}</b> <s>${m(x.was)}</s>`:m(x.price)}</p>${x.cart?`<p class="cart">About ${m(x.cart)} after the extra sale discount in cart.</p>`:""}<p>${esc(x.why)}</p>${x.fit?`<p><strong>Fit:</strong> ${esc(x.fit)}</p>`:""}${ok(x.url)?`<a class="cta wine" href="${esc(x.url)}" target="_blank" rel="noopener">Shop at ${esc(x.shop.split(",")[0])}</a>`:""}<button class="sv" data-s="${esc(id)}" aria-pressed="${on}">${on?"Saved":"Save"}</button></div></div>`;if(!$("dlg").open)$("dlg").showModal()};
+shop(){const cats=[...new Set(live.map(x=>x.category))],moods=[...new Set(live.flatMap(x=>x.mood||[]))].map(k=>{const a=live.filter(x=>(x.mood||[]).includes(k));return [k,a.length,a[Math.min(3,a.length-1)]]}).filter(x=>x[1]>2).sort((a,b)=>b[1]-a[1]).slice(0,8);
+return `<section class="hero"><div class="w"><div class="top"><h1>Boho, with a city streak</h1><p>${live.length} pieces, ${live.filter(x=>x.used).length} of them secondhand. New finds every week.</p></div><div class="sky">${live.slice(0,7).map((x,i)=>`<button class="${shp(x)}" style="--h:${H[i]}" data-o="${esc(x.id)}" aria-label="View ${esc(x.name)}">${img(x,"eager")}</button>`).join("")}</div></div></section>
+<div class="key"><div class="w"><span><i class="boho"></i>Arches are boho</span><span><i class="city"></i>Square windows are city</span><span><i class="mix"></i>Half and half is both</span><span><i style="background:var(--gold)"></i>Gold tags are secondhand</span></div></div>
+<div class="w"><div class="moods" role="group" aria-label="Mood">${moods.map(([k,,x])=>`<button ${P("mood",k)}><span>${img(x)}</span>${esc(k)}</button>`).join("")}</div>
+<div class="bar"><div class="seg" role="group" aria-label="Vibe">${[["all","All"],["boho","Boho"],["city","City"]].map(([v,t])=>`<button ${P("vibe",v)}>${t}</button>`).join("")}</div><div class="seg" role="group" aria-label="New or secondhand">${[["all","Everything"],["new","New"],["used","Secondhand"]].map(([v,t])=>`<button ${P("src",v)}>${t}</button>`).join("")}</div>${sel("cat","Category",[["","All categories"],...cats.map(c=>[c,c])])}${sel("price","Price",[["","Any price"],["30","Under $30"],["50","Under $50"],["100","Under $100"]])}${sel("sort","Sort",[["","Featured"],["low","Price, low to high"],["high","Price, high to low"]])}<span class="cnt" id="cnt" role="status"></span></div><div id="res"></div></div>`},
+outfits(){return `<div class="w">${hd("Get dressed","Whole outfits from what's in the shop. Tap any piece to see it.")}<div class="o">${B[0].outfits.map(o=>{const p=o.items.map(i=>all[i]).filter(x=>x&&!x.gone);return p.length<3?"":`<article><div><h3>${esc(o.name)}</h3><p>${esc(o.note)}</p><p class="tot">About ${m(p.reduce((s,x)=>s+eff(x),0))} for all ${p.length}</p></div><div class="q">${p.map(x=>ph(x)).join("")}</div></article>`}).join("")}</div></div>`},
+saved(){const a=S.map(i=>all[i]).filter(Boolean);return `<div class="w">${a.length?hd("Your keepers",`Saved in this browser. <button class="x" id="copy">Copy list</button> <span id="out" role="status"></span>`)+grid(a):`<div class="emp"><h2 class="s">Nothing saved yet</h2><p>Tap a heart and the piece will wait for you here.</p><a class="cta" href="#shop">Back to the shop</a></div>`}</div>`},
+archive(){const a=[...B.slice(KEEP).flatMap(b=>b.items),...B.slice(0,KEEP).flatMap(b=>b.items.filter(x=>x.gone))];return `<div class="w">${a.length?hd("The archive","Older finds and sold pieces. Prices are from the day they were found.")+grid(a):`<div class="emp"><h2 class="s">The archive is empty for now</h2><p>Pieces move here after three weeks, or when they sell.</p><a class="cta" href="#shop">Back to the shop</a></div>`}</div>`}};
+const route=()=>{const k=location.hash.slice(1);return V[k]?k:"shop"},count=()=>{$("n").textContent=S.length?`(${S.length})`:""};
+const show=()=>{const r=route();document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+r?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));$("v").innerHTML=V[r]();if(r==="shop")res();count()};
+const open=id=>{const x=all[id];if(!x)return;const on=S.includes(id),sh=esc(x.shop.split(",")[0]);$("dlg").innerHTML=`<div class="d"><div class="im"><div class="${shp(x)}">${img(x)}</div></div><div class="tx"><button class="x" id="cl">Close</button><p class="br">${esc(x.brand)}${x.brand===x.shop?"":", on "+sh}</p><h2 id="dt">${esc(x.name)}</h2><p>${esc(x.color)}</p><p class="pr">${m(x.price)} ${x.was?`<s>${m(x.was)}</s>`:""}</p>${x.cart?`<p class="n">About ${m(x.cart)} after the extra sale discount in cart.</p>`:""}${x.used?`<p class="n u">${x.gone?"This one has sold.":"Secondhand, and probably the only one. Check the listing for size and condition."}</p>`:""}<p>${esc(x.why)}</p>${x.fit?`<p><strong>Fit:</strong> ${esc(x.fit)}</p>`:""}${ok(x.url)?`<a class="cta" href="${esc(x.url)}" target="_blank" rel="noopener">See it on ${sh}</a>`:""}<button class="sv" data-s="${esc(id)}" aria-pressed="${on}">${on?"Saved":"Save"}</button></div></div>`;if(!$("dlg").open)$("dlg").showModal()};
 document.addEventListener("click",async e=>{const t=e.target,s=t.closest("[data-s]"),o=t.closest("[data-o]"),q=t.closest("[data-f]");
  if(s){const i=s.dataset.s;S=S.includes(i)?S.filter(y=>y!==i):[...S,i];try{localStorage.setItem("fitcheck-saved",JSON.stringify(S))}catch(_){}
   document.querySelectorAll("[data-s]").forEach(b=>{if(b.dataset.s!==i)return;b.setAttribute("aria-pressed",S.includes(i));if(b.classList.contains("sv"))b.textContent=S.includes(i)?"Saved":"Save"});count();if(route()==="saved")show()}
- else if(o)open(o.dataset.o);else if(q){f[q.dataset.f]=q.dataset.v;shopGrid()}
+ else if(o)open(o.dataset.o);else if(q){const k=q.dataset.f;f[k]=k==="mood"&&f.mood===q.dataset.v?"":q.dataset.v;lim=STEP;res()}
+ else if(t.id==="more"){lim+=STEP;const y=scrollY;res();scrollTo(0,y)}
+ else if(t.id==="clr"){Object.assign(f,{vibe:"all",src:"all",cat:"",mood:"",price:""});lim=STEP;show()}
  else if(t.id==="cl"||t.id==="dlg")$("dlg").close();
  else if(t.id==="copy"){const x="Saved: "+S.map(i=>all[i]?.name).filter(Boolean).join(", ");try{await navigator.clipboard.writeText(x);$("out").textContent="Copied"}catch(_){$("out").textContent=x}}});
-document.addEventListener("change",e=>{if(e.target.id==="sort"){f.sort=e.target.value;shopGrid()}});
+document.addEventListener("change",e=>{const k=e.target.dataset.k;if(k){f[k]=e.target.value;lim=STEP;res()}});
 document.addEventListener("error",e=>{const i=e.target;if(i.tagName==="IMG"&&i.dataset.n){const s=document.createElement("span");s.className="no";s.textContent=i.dataset.n;i.replaceWith(s)}},true);
 addEventListener("hashchange",()=>{show();scrollTo(0,0)});
-fetch("finds.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{B=d.batches.sort((a,b)=>b.date.localeCompare(a.date));B.forEach(b=>b.items.forEach(x=>all[x.id]=x));$("when").textContent="Last updated "+day(B[0].date)+".";show()}).catch(()=>{$("v").innerHTML='<div class="w"><div class="emp">The finds did not load. Try refreshing the page.</div></div>'});
+fetch("finds.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{B=d.batches.sort((a,b)=>b.date.localeCompare(a.date));B.forEach(b=>b.items.forEach(x=>all[x.id]=x));live=B.slice(0,KEEP).flatMap(b=>b.items.filter(x=>!x.gone));$("when").textContent="Last updated "+day(B[0].date)+".";show()}).catch(()=>{$("v").innerHTML='<div class="w"><div class="emp">The finds did not load. Try refreshing the page.</div></div>'});
 }</script></body></html>
