@@ -2190,6 +2190,88 @@
       "Plaid & print"
      ],
      "used": true
+    },
+    {
+     "id": "2026-12-28-white-tee",
+     "category": "Tops",
+     "vibe": [
+      "city"
+     ],
+     "name": "Organic Cotton Boxy Tee",
+     "brand": "Quince",
+     "shop": "Quince",
+     "color": "White",
+     "price": 16,
+     "was": null,
+     "cart": null,
+     "why": "The plain one that everything else leans on.",
+     "fit": "Boxy.",
+     "url": "https://www.quince.com/women/womens-100-organic-cotton-boxy-crewneck-tee?color=classic-white&gender=women",
+     "image": "https://images.quince.com/4NSDigI7FExbvzUjczzJQu/cc31a0a80ed9827c18a87855c6200248/W-BLO-16-CLWHT-11364_EDITED_1.jpg?w=800&q=70&fm=webp",
+     "mood": [],
+     "used": false
+    },
+    {
+     "id": "2026-12-28-green-tee",
+     "category": "Tops",
+     "vibe": [
+      "city"
+     ],
+     "name": "Organic Cotton Boxy Tee",
+     "brand": "Quince",
+     "shop": "Quince",
+     "color": "Dusty green",
+     "price": 16,
+     "was": null,
+     "cart": null,
+     "why": "A plain tee, but in a green that does something for you.",
+     "fit": "Boxy.",
+     "url": "https://www.quince.com/women/womens-100-organic-cotton-boxy-crewneck-tee?color=dusty-pinon-green&gender=women",
+     "image": "https://images.quince.com/2jBn7RqF2g9Wj5WEZ3xdsp/dccd3366458eeebb1d168153fdcc9dcb/W-LKT-125-DPIGRN-01_EDITED.jpg?w=800&q=70&fm=webp",
+     "mood": [],
+     "used": false
+    },
+    {
+     "id": "2026-12-28-stripe-oxford",
+     "category": "Tops",
+     "vibe": [
+      "city"
+     ],
+     "name": "Relaxed Oxford Shirt",
+     "brand": "Quince",
+     "shop": "Quince",
+     "color": "Blue mariner stripe",
+     "price": 39.9,
+     "was": null,
+     "cart": null,
+     "why": "Crisp blue stripes, equally good buttoned up or thrown open.",
+     "fit": "Relaxed.",
+     "url": "https://www.quince.com/women/organic-cotton-relaxed-oxford-shirt?color=navy-mariner-stripe&gender=women",
+     "image": "https://images.quince.com/5zOkJGaDyrG8ggLxcfjmLP/3212f235ca5962dbcfb53ab23432348c/W-LKT-85-NAVMARS-01_EDITED.jpg?w=800&q=70&fm=webp",
+     "mood": [],
+     "used": false
+    },
+    {
+     "id": "2026-12-28-croco-belt",
+     "category": "Accessories",
+     "vibe": [
+      "city"
+     ],
+     "name": "Sofia Leather Skinny Belt",
+     "brand": "Quince",
+     "shop": "Quince",
+     "color": "Espresso croc",
+     "price": 40,
+     "was": null,
+     "cart": null,
+     "why": "A slim brown belt with a gold buckle to pull it all together.",
+     "fit": "",
+     "url": "https://www.quince.com/women/sofia-european-leather-skinny-belt?color=espresso-croco&gender=women",
+     "image": "https://images.quince.com/4wM6RzbJN95zR3sNx0rMRP/15ce4023708387b2e6dac96e3dff3e72/W-BLT-1-ESPR-CROC_140_EDITED.jpg?w=800&q=70&fm=webp",
+     "mood": [
+      "Leather & suede"
+     ],
+     "used": false
     }
    ],
    "outfits": [
@@ -2314,5 +2396,121 @@
     }
    ]
   }
- ]
+ ],
+ "capsule": {
+  "title": "The capsule",
+  "note": "Deep, warm and a little moody: greens, navy, chocolate and cream, with burgundy as the signature.",
+  "palette": [
+   [
+    "Navy",
+    "#17243d"
+   ],
+   [
+    "Forest green",
+    "#26483a"
+   ],
+   [
+    "Chocolate",
+    "#4a2c20"
+   ],
+   [
+    "Camel",
+    "#b88d5e"
+   ],
+   [
+    "Cream",
+    "#efe5d2"
+   ],
+   [
+    "Clear blue",
+    "#6f9cc9"
+   ],
+   [
+    "Burgundy",
+    "#6b1329"
+   ]
+  ],
+  "start": [
+   "2026-12-28-white-tee",
+   "2026-12-28-stripe-oxford",
+   "2026-12-28-green-waffle",
+   "2026-12-28-bella-jeans",
+   "2026-12-28-u2-bomber",
+   "2026-12-28-dorene-boots",
+   "2026-12-28-nash-cognac"
+  ],
+  "groups": [
+   {
+    "name": "Tops",
+    "role": "top",
+    "items": [
+     "2026-12-28-white-tee",
+     "2026-12-28-green-tee",
+     "2026-12-28-stripe-oxford",
+     "2026-12-28-eloise-blouse",
+     "2026-12-28-mesh-mock-neck",
+     "2026-12-28-brown-velvet-top",
+     "2026-12-28-lace-trim-knit",
+     "2026-12-28-green-waffle",
+     "2026-12-28-alpaca-crew"
+    ]
+   },
+   {
+    "name": "Bottoms",
+    "role": "bottom",
+    "items": [
+     "2026-12-28-bella-jeans",
+     "2026-12-28-jenna-jeans",
+     "2026-12-28-colette-velvet",
+     "2026-12-28-pinstripe-trousers",
+     "2026-12-28-chino-maxi"
+    ]
+   },
+   {
+    "name": "Dresses",
+    "role": "dress",
+    "items": [
+     "2026-12-28-reformation-green",
+     "2026-12-28-peregrine-dress"
+    ]
+   },
+   {
+    "name": "Layers",
+    "role": "layer",
+    "items": [
+     "2026-12-28-u2-bomber",
+     "2026-12-28-jonas-blazer",
+     "2026-12-28-beige-cardi"
+    ]
+   },
+   {
+    "name": "Shoes",
+    "role": "shoes",
+    "items": [
+     "2026-12-28-dorene-boots",
+     "2026-12-28-frye-riding",
+     "2026-12-28-spezial-maroon"
+    ]
+   },
+   {
+    "name": "Finishing touches",
+    "role": "extra",
+    "items": [
+     "2026-12-28-nash-cognac",
+     "2026-12-28-croco-belt",
+     "2026-12-28-garnet-huggies"
+    ]
+   }
+  ],
+  "avoid": [
+   [
+    "2026-12-28-brown-velvet-top",
+    "2026-12-28-colette-velvet"
+   ],
+   [
+    "2026-12-28-stripe-oxford",
+    "2026-12-28-pinstripe-trousers"
+   ]
+  ]
+ }
 }
