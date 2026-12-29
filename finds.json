@@ -1,0 +1,209 @@
+{
+ "batches": [
+  {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "id": "2026-12-28-alpaca-crew",
+     "shape": "sweater",
+     "name": "Lofty baby alpaca oversized crew",
+     "shop": "Quince, Fig Burgundy",
+     "price": 90,
+     "was": null,
+     "why": "The slouchy oxblood knit that anchors everything. Free returns for 365 days.",
+     "fit": "Cut oversized already, so size down if between sizes.",
+     "url": "https://www.quince.com/women/women-s-lofty-baby-alpaca-oversized-crew?color=fig-burgundy&gender=women",
+     "color": "#8a1c3a",
+     "trim": "#641029"
+    },
+    {
+     "id": "2026-12-28-bella-jeans",
+     "shape": "jeans",
+     "name": "Bella stretch wide-leg jeans",
+     "shop": "Quince, Deep Rinse",
+     "price": 50,
+     "was": null,
+     "why": "The go-to wide leg, in a dark rinse that dresses up.",
+     "fit": "High rise, four lengths.",
+     "url": "https://www.quince.com/women/stretch-high-rise-wide-leg-jeans-30?color=deep-rinse&gender=women",
+     "color": "#1b2c4c",
+     "trim": "#0c172c"
+    },
+    {
+     "id": "2026-12-28-stride-cuffed",
+     "shape": "cuffed",
+     "name": "High rise stride cuffed jeans",
+     "shop": "Gap, light indigo",
+     "price": 59.99,
+     "was": 89.95,
+     "why": "A big turned-up cuff in a light vintage wash.",
+     "fit": "Loose; Gap suggests sizing down for a slimmer fit.",
+     "url": "https://www.gap.com/browse/product.do?pid=740118002",
+     "color": "#86a6c9",
+     "trim": "#5d80a8"
+    },
+    {
+     "id": "2026-12-28-dorene-boots",
+     "shape": "boot",
+     "name": "Dorene block heel booties",
+     "shop": "Steve Madden at Macy's, Burgundy Leather",
+     "price": 95.4,
+     "was": 159,
+     "why": "Square toe, glossy oxblood, walkable 1.25 inch heel.",
+     "fit": "Macy's says true to size.",
+     "url": "https://www.macys.com/shop/product/steve-madden-womens-dorene-block-heel-ankle-booties?ID=27368325",
+     "color": "#6b1329",
+     "trim": "#3a0815"
+    },
+    {
+     "id": "2026-12-28-mylie-bag",
+     "shape": "bag",
+     "name": "The Mylie suede shoulder bag",
+     "shop": "Madewell at Nordstrom, Sangria",
+     "price": 75.2,
+     "was": 188,
+     "why": "Slouchy red suede, real leather. The extra 20% off ends December 29.",
+     "fit": "",
+     "url": "https://www.nordstrom.com/s/the-mylie-suede-shoulder-bag/8903864",
+     "color": "#a23a4c",
+     "trim": "#6f1c2d"
+    },
+    {
+     "id": "2026-12-28-west-village-bomber",
+     "shape": "bomber",
+     "name": "West Village faux leather bomber",
+     "shop": "Abercrombie, Espresso",
+     "price": 112,
+     "was": 160,
+     "why": "The worn-in brown jacket look. Showed as $112 or $128 depending on color, so check Espresso.",
+     "fit": "Reviewers say it runs somewhat large.",
+     "url": "https://www.abercrombie.com/shop/us/p/a-and-f-west-village-vegan-leather-bomber-jacket-63354821",
+     "color": "#55301f",
+     "trim": "#331a0f"
+    },
+    {
+     "id": "2026-12-28-mesh-mock-neck",
+     "shape": "top",
+     "name": "Flocked mesh mock neck top",
+     "shop": "Abercrombie, Rich Brown",
+     "price": 55,
+     "was": null,
+     "why": "Sheer brown floral, good under jackets or alone.",
+     "fit": "Reviewers say true to size.",
+     "url": "https://www.abercrombie.com/shop/us/p/flocked-mesh-mock-neck-top-64031319",
+     "color": "#7a4238",
+     "trim": "#35130f"
+    },
+    {
+     "id": "2026-12-28-ivy-vest",
+     "shape": "vest",
+     "name": "1990s embroidered sweater vest",
+     "shop": "Ivy, secondhand on Etsy",
+     "price": 26.99,
+     "was": null,
+     "why": "Cream knit with wine-red flowers. Only one exists.",
+     "fit": "One secondhand size only; see the listing.",
+     "url": "https://www.etsy.com/listing/4642585690/ivy-womens-sweater-vest-size-small-cream",
+     "color": "#eadfca",
+     "trim": "#7b1a35"
+    },
+    {
+     "id": "2026-12-28-spezial-maroon",
+     "shape": "shoe",
+     "name": "Handball Spezial sneakers",
+     "shop": "adidas at Nordstrom, Maroon",
+     "price": 110,
+     "was": null,
+     "why": "Retro gum-sole adidas in maroon.",
+     "fit": "Many customers say it runs large.",
+     "url": "https://www.nordstrom.com/s/handball-spezial-sneaker-women/9090820?color=MAROON%2F%20VANILLA%2F%20GOLD",
+     "color": "#7b1730",
+     "trim": "#f2e4c4"
+    },
+    {
+     "id": "2026-12-28-garnet-huggies",
+     "shape": "hoop",
+     "name": "Garnet huggie hoops",
+     "shop": "SkyStoneCollectives on Etsy",
+     "price": 48.75,
+     "was": 65,
+     "why": "Gold-plated silver with garnet-colored cubic zirconia.",
+     "fit": "12 mm across.",
+     "url": "https://www.etsy.com/listing/1343110063/garnet-huggie-hoop-earrings-14k-gold",
+     "color": "#a5122c",
+     "trim": "#a5122c"
+    },
+    {
+     "id": "2026-12-28-plaid-scarf",
+     "shape": "scarf",
+     "name": "Green and orange plaid scarf",
+     "shop": "LEYOOLI on Etsy",
+     "price": 30.24,
+     "was": 33.6,
+     "why": "Fluffy brushed plaid with long fringe.",
+     "fit": "About 14 by 87 inches.",
+     "url": "https://www.etsy.com/listing/4418893279/plaid-mohair-scarf-with-fringe-green",
+     "color": "#c9602f",
+     "trim": "#5c6b2f"
+    },
+    {
+     "id": "2026-12-28-sofia-belt",
+     "shape": "belt",
+     "name": "Sofia leather skinny belt",
+     "shop": "Quince, Espresso Croco",
+     "price": 40,
+     "was": null,
+     "why": "Brown croc-embossed leather with a gold buckle.",
+     "fit": "",
+     "url": "https://www.quince.com/women/sofia-european-leather-skinny-belt?color=espresso-croco&gender=women",
+     "color": "#4a2718",
+     "trim": "#2a130a"
+    }
+   ],
+   "outfits": [
+    {
+     "name": "Everyday oxblood",
+     "note": "Sweater half-tucked, everything else dark and simple.",
+     "items": [
+      "2026-12-28-alpaca-crew",
+      "2026-12-28-bella-jeans",
+      "2026-12-28-dorene-boots",
+      "2026-12-28-mylie-bag",
+      "2026-12-28-garnet-huggies"
+     ]
+    },
+    {
+     "name": "Vintage Saturday",
+     "note": "Button the vest and wear it as a top, or layer it over a white tee.",
+     "items": [
+      "2026-12-28-ivy-vest",
+      "2026-12-28-stride-cuffed",
+      "2026-12-28-spezial-maroon",
+      "2026-12-28-sofia-belt"
+     ]
+    },
+    {
+     "name": "Dinner out",
+     "note": "Sheer floral against dark denim, with garnets up top.",
+     "items": [
+      "2026-12-28-mesh-mock-neck",
+      "2026-12-28-bella-jeans",
+      "2026-12-28-dorene-boots",
+      "2026-12-28-garnet-huggies",
+      "2026-12-28-mylie-bag"
+     ]
+    },
+    {
+     "name": "Freezing but cute",
+     "note": "Zip the bomber and let the scarf be the loud part.",
+     "items": [
+      "2026-12-28-west-village-bomber",
+      "2026-12-28-plaid-scarf",
+      "2026-12-28-stride-cuffed",
+      "2026-12-28-dorene-boots"
+     ]
+    }
+   ]
+  }
+ ]
+}
