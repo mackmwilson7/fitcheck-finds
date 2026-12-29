@@ -156,6 +156,30 @@
      "used": false
     },
     {
+     "id": "2026-12-28-kori-dress",
+     "category": "Dresses",
+     "vibe": [
+      "boho",
+      "city"
+     ],
+     "name": "Kori Knit Dress",
+     "brand": "Reformation",
+     "shop": "Reformation",
+     "color": "Brown print",
+     "price": 99,
+     "was": 198,
+     "cart": null,
+     "why": "A long printed dress that was clearly waiting for tall boots.",
+     "fit": "",
+     "url": "https://www.thereformation.com/products/kori-knit-dress/1315419TOY.html",
+     "image": "https://media.thereformation.com/image/upload/f_auto,q_auto,dpr_1.0/w_800,c_scale//PRD-SFCC/1315419/STORY/1315419.1.STORY?_s=RAABAB0",
+     "mood": [
+      "Plaid & print",
+      "Knits"
+     ],
+     "used": false
+    },
+    {
      "id": "2026-12-28-barn-jacket",
      "category": "Jackets",
      "vibe": [
@@ -222,6 +246,26 @@
       "Knits"
      ],
      "used": true
+    },
+    {
+     "id": "2026-12-28-navy-cord-jacket",
+     "category": "Jackets",
+     "vibe": [
+      "city"
+     ],
+     "name": "Corduroy Utility Jacket",
+     "brand": "Madewell",
+     "shop": "Madewell",
+     "color": "Navy",
+     "price": 129.99,
+     "was": 178,
+     "cart": 65,
+     "why": "Navy cord, neat collar, goes over everything. Code NEWYEAR takes off another 50%.",
+     "fit": "",
+     "url": "https://www.madewell.com/p/womens/clothing/jackets/jackets/corduroy-utility-jacket/OB092/?ccode=BL5912",
+     "image": "https://www.madewell.com/images/OB092_BL5912_m?wid=700&hei=889&fmt=jpeg&fit=crop&qlt=75",
+     "mood": [],
+     "used": false
     },
     {
      "id": "2026-12-28-encore-flares",
@@ -292,6 +336,28 @@
      "used": true
     },
     {
+     "id": "2026-12-28-cary-olive",
+     "category": "Jeans & pants",
+     "vibe": [
+      "city"
+     ],
+     "name": "Cary Low Rise Slouchy Wide Leg Jeans",
+     "brand": "Reformation",
+     "shop": "Reformation",
+     "color": "Dark olive",
+     "price": 89,
+     "was": 178,
+     "cart": null,
+     "why": "Slouchy wide legs in an olive that acts like a neutral.",
+     "fit": "",
+     "url": "https://www.thereformation.com/products/cary-low-rise-slouchy-wide-leg-jeans/1313451RKO.html",
+     "image": "https://media.thereformation.com/image/upload/f_auto,q_auto,dpr_1.0/w_800,c_scale//PRD-SFCC/1313451/DARK_OLIVE/1313451.1.DARK_OLIVE?_s=RAABAB0",
+     "mood": [
+      "Denim"
+     ],
+     "used": false
+    },
+    {
      "id": "2026-12-28-mylie-bag",
      "category": "Bags",
      "vibe": [
@@ -358,6 +424,28 @@
       "Leather & suede"
      ],
      "used": true
+    },
+    {
+     "id": "2026-12-28-eva-blouse",
+     "category": "Tops",
+     "vibe": [
+      "boho"
+     ],
+     "name": "Eva Ruffle Lace Babydoll Blouse",
+     "brand": "Kimchi Blue",
+     "shop": "Urban Outfitters",
+     "color": "Brown",
+     "price": 34.99,
+     "was": 69,
+     "cart": 21,
+     "why": "Chocolate ruffles, ribbon tie, zero effort.",
+     "fit": "",
+     "url": "https://www.urbanoutfitters.com/shop/kimchi-blue-eva-ruffle-lace-babydoll-blouse?color=020",
+     "image": "https://images.urbndata.com/is/image/UrbanOutfitters/112150461_020_b?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640",
+     "mood": [
+      "Lace & sheer"
+     ],
+     "used": false
     },
     {
      "id": "2026-12-28-alpaca-crew",
@@ -472,6 +560,29 @@
      "used": false
     },
     {
+     "id": "2026-12-28-dominique-boot",
+     "category": "Shoes",
+     "vibe": [
+      "boho",
+      "city"
+     ],
+     "name": "Dominique Ankle Boot",
+     "brand": "Reformation",
+     "shop": "Reformation",
+     "color": "Sienna suede",
+     "price": 199,
+     "was": 398,
+     "cart": null,
+     "why": "Low, square-heeled brown suede at half the original price.",
+     "fit": "",
+     "url": "https://www.thereformation.com/products/dominique-ankle-boot/1318905NND.html",
+     "image": "https://media.thereformation.com/image/upload/f_auto,q_auto,dpr_1.0/w_800,c_scale//PRD-SFCC/1318905/SIENNA_SUEDE/1318905.1.SIENNA_SUEDE?_s=RAABAB0",
+     "mood": [
+      "Leather & suede"
+     ],
+     "used": false
+    },
+    {
      "id": "2026-12-28-rust-paisley-blouse",
      "category": "Tops",
      "vibe": [
@@ -535,6 +646,28 @@
      "image": "https://images.urbndata.com/is/image/Anthropologie/4122951690100_093_b2?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640",
      "mood": [
       "Denim"
+     ],
+     "used": false
+    },
+    {
+     "id": "2026-12-28-caspia-cardigan",
+     "category": "Knits",
+     "vibe": [
+      "city"
+     ],
+     "name": "Caspia Cashmere Cropped Cardigan",
+     "brand": "Reformation",
+     "shop": "Reformation",
+     "color": "Espresso",
+     "price": 99,
+     "was": 198,
+     "cart": null,
+     "why": "Cashmere in espresso, cropped just right for high waists.",
+     "fit": "",
+     "url": "https://www.thereformation.com/products/caspia-cashmere-cropped-cardigan/1316165SSO.html",
+     "image": "https://media.thereformation.com/image/upload/f_auto,q_auto,dpr_1.0/w_800,c_scale//PRD-SFCC/1316165/ESPRESSO/1316165.1.ESPRESSO?_s=RAABAB0",
+     "mood": [
+      "Knits"
      ],
      "used": false
     },
@@ -607,6 +740,28 @@
      "used": false
     },
     {
+     "id": "2026-12-28-with-love-plaid",
+     "category": "Dresses",
+     "vibe": [
+      "boho"
+     ],
+     "name": "With Love Plaid Puff Sleeve Mini Dress",
+     "brand": "BDG",
+     "shop": "Urban Outfitters",
+     "color": "Blue plaid",
+     "price": 49.99,
+     "was": 69,
+     "cart": 30,
+     "why": "Blue plaid and puff sleeves; add boots and a big coat.",
+     "fit": "",
+     "url": "https://www.urbanoutfitters.com/shop/bdg-with-love-plaid-puff-sleeve-mini-dress?color=041",
+     "image": "https://images.urbndata.com/is/image/UrbanOutfitters/112046347_041_b?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640",
+     "mood": [
+      "Plaid & print"
+     ],
+     "used": false
+    },
+    {
      "id": "2026-12-28-andrew-marc",
      "category": "Jackets",
      "vibe": [
@@ -673,6 +828,27 @@
      "used": false
     },
     {
+     "id": "2026-12-28-paisley-bag",
+     "category": "Bags",
+     "vibe": [
+      "boho",
+      "city"
+     ],
+     "name": "The Paisley Crossbody Bag",
+     "brand": "Madewell",
+     "shop": "Madewell",
+     "color": "Woven navy",
+     "price": 94.99,
+     "was": 118,
+     "cart": 57,
+     "why": "A small woven bag in the deepest blue. Code NEWYEAR takes off another 40%.",
+     "fit": "",
+     "url": "https://www.madewell.com/p/womens/accessories/bags/crossbody-bags/the-paisley-crossbody-bag/OC260/?ccode=BL6582",
+     "image": "https://www.madewell.com/images/OC260_BL6582_ld?wid=700&hei=889&fmt=jpeg&fit=crop&qlt=75",
+     "mood": [],
+     "used": false
+    },
+    {
      "id": "2026-12-28-madden-riding",
      "category": "Shoes",
      "vibe": [
@@ -736,6 +912,28 @@
      "url": "https://www.etsy.com/listing/1343110063/garnet-huggie-hoop-earrings-14k-gold",
      "image": "https://i.etsystatic.com/10694471/r/il/c6d5d3/5826050105/il_1080xN.5826050105_t1xn.jpg",
      "mood": [],
+     "used": false
+    },
+    {
+     "id": "2026-12-28-layla-skirt",
+     "category": "Skirts",
+     "vibe": [
+      "boho"
+     ],
+     "name": "Layla Skirt",
+     "brand": "Reformation",
+     "shop": "Reformation",
+     "color": "Pale blue print",
+     "price": 84,
+     "was": 168,
+     "cart": null,
+     "why": "A light blue midi to wear with a chunky knit now, a tank later.",
+     "fit": "",
+     "url": "https://www.thereformation.com/products/layla-skirt/1312501OOK.html",
+     "image": "https://media.thereformation.com/image/upload/f_auto,q_auto,dpr_1.0/w_800,c_scale//PRD-SFCC/1312501/BROOKE/1312501.1.BROOKE?_s=RAABAB0",
+     "mood": [
+      "Plaid & print"
+     ],
      "used": false
     },
     {
@@ -806,6 +1004,27 @@
      "used": false
     },
     {
+     "id": "2026-12-28-billie-jacket",
+     "category": "Jackets",
+     "vibe": [
+      "boho",
+      "city"
+     ],
+     "name": "The Billie Short Jacket",
+     "brand": "Madewell",
+     "shop": "Madewell",
+     "color": "Camel with dark collar",
+     "price": 149.99,
+     "was": 218,
+     "cart": 105,
+     "why": "The barn jacket, but make it downtown. Code NEWYEAR takes off another 30%.",
+     "fit": "",
+     "url": "https://www.madewell.com/p/womens/clothing/jackets/jackets/the-billie-short-jacket/NW759/?ccode=BR0069",
+     "image": "https://www.madewell.com/images/NW759_BR0069_m?wid=700&hei=889&fmt=jpeg&fit=crop&qlt=75",
+     "mood": [],
+     "used": false
+    },
+    {
      "id": "2026-12-28-coach-tassel",
      "category": "Bags",
      "vibe": [
@@ -872,6 +1091,28 @@
      "used": false
     },
     {
+     "id": "2026-12-28-manon-dress",
+     "category": "Dresses",
+     "vibe": [
+      "city"
+     ],
+     "name": "Manon Denim Midi Dress",
+     "brand": "Reformation",
+     "shop": "Reformation",
+     "color": "Dark denim",
+     "price": 124,
+     "was": 248,
+     "cart": null,
+     "why": "Dark denim with a slit, dressy without trying.",
+     "fit": "",
+     "url": "https://www.thereformation.com/products/manon-denim-midi-dress/1319334PRR.html",
+     "image": "https://media.thereformation.com/image/upload/f_auto,q_auto,dpr_1.0/w_800,c_scale//PRD-SFCC/1319334/PRESPA/1319334.1.PRESPA?_s=RAABAB0",
+     "mood": [
+      "Denim"
+     ],
+     "used": false
+    },
+    {
      "id": "2026-12-28-u2-bomber",
      "category": "Jackets",
      "vibe": [
@@ -934,6 +1175,29 @@
      "image": "https://www.gap.com/webcontent/0057/788/176/cn57788176.jpg",
      "mood": [
       "Denim"
+     ],
+     "used": false
+    },
+    {
+     "id": "2026-12-28-scarf-cardigan",
+     "category": "Knits",
+     "vibe": [
+      "boho",
+      "city"
+     ],
+     "name": "Scarf-Tie Cardigan",
+     "brand": "Madewell",
+     "shop": "Madewell",
+     "color": "Burgundy marl",
+     "price": 119.99,
+     "was": 158,
+     "cart": 84,
+     "why": "Merino with its own built-in scarf, in the good burgundy. Code NEWYEAR takes off another 30%.",
+     "fit": "",
+     "url": "https://www.madewell.com/p/womens/clothing/sweaters/cardigans/scarf-tie-cardigan-in-100-merino-wool/OC019/?ccode=SX1290",
+     "image": "https://www.madewell.com/images/OC019_SX1290_m?wid=700&hei=889&fmt=jpeg&fit=crop&qlt=75",
+     "mood": [
+      "Knits"
      ],
      "used": false
     },
@@ -1007,6 +1271,26 @@
      "used": false
     },
     {
+     "id": "2026-12-28-devon-pant",
+     "category": "Jeans & pants",
+     "vibe": [
+      "city"
+     ],
+     "name": "The Devon Pant",
+     "brand": "Madewell",
+     "shop": "Madewell",
+     "color": "Caramel brown",
+     "price": 78.99,
+     "was": 98,
+     "cart": 39,
+     "why": "Swishy wide-leg trousers in warm caramel. Code NEWYEAR takes off another 50%.",
+     "fit": "",
+     "url": "https://www.madewell.com/p/womens/clothing/pants/the-devon-pant/OA929/?ccode=BR5188",
+     "image": "https://www.madewell.com/images/OA929_BR5188_m?wid=700&hei=889&fmt=jpeg&fit=crop&qlt=75",
+     "mood": [],
+     "used": false
+    },
+    {
      "id": "2026-12-28-lexa-top",
      "category": "Tops",
      "vibe": [
@@ -1074,6 +1358,29 @@
      "used": false
     },
     {
+     "id": "2026-12-28-tommie-dress",
+     "category": "Dresses",
+     "vibe": [
+      "boho"
+     ],
+     "name": "Tommie Knit Dress",
+     "brand": "Reformation",
+     "shop": "Reformation",
+     "color": "Emerald tapestry",
+     "price": 99,
+     "was": 198,
+     "cart": null,
+     "why": "Mossy green tapestry print, long sleeves, very good manners.",
+     "fit": "",
+     "url": "https://www.thereformation.com/products/tommie-knit-dress/1313774ETP.html",
+     "image": "https://media.thereformation.com/image/upload/f_auto,q_auto,dpr_1.0/w_800,c_scale//PRD-SFCC/1313774/EMERALD_TAPESTRY/1313774.1.EMERALD_TAPESTRY?_s=RAABAB0",
+     "mood": [
+      "Plaid & print",
+      "Knits"
+     ],
+     "used": false
+    },
+    {
      "id": "2026-12-28-talbots-vest",
      "category": "Knits",
      "vibe": [
@@ -1135,6 +1442,26 @@
      "fit": "",
      "url": "https://www.anthropologie.com/shop/raisonnel-100-cotton-funnel-neck-utility-jacket2?color=224&type=STANDARD",
      "image": "https://images.urbndata.com/is/image/Anthropologie/4115974720014_224_b14?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640",
+     "mood": [],
+     "used": false
+    },
+    {
+     "id": "2026-12-28-boxy-blue-shirt",
+     "category": "Tops",
+     "vibe": [
+      "city"
+     ],
+     "name": "The Boxy Easy Shirt",
+     "brand": "Madewell",
+     "shop": "Madewell",
+     "color": "Clear blue",
+     "price": 64.99,
+     "was": 88,
+     "cart": 32,
+     "why": "A crisp cotton shirt in a proper blue-sky blue. Code NEWYEAR takes off another 50%.",
+     "fit": "",
+     "url": "https://www.madewell.com/p/womens/clothing/tops-shirts/button-downs/the-boxy-easy-shirt/OB063/?ccode=WR2733",
+     "image": "https://www.madewell.com/images/OB063_WR2733_m?wid=700&hei=889&fmt=jpeg&fit=crop&qlt=75",
      "mood": [],
      "used": false
     },
@@ -1248,6 +1575,26 @@
      "used": false
     },
     {
+     "id": "2026-12-28-blaine-jacket",
+     "category": "Jackets",
+     "vibe": [
+      "city"
+     ],
+     "name": "Blaine Cotton Canvas Utility Jacket",
+     "brand": "BDG",
+     "shop": "Urban Outfitters",
+     "color": "Olive",
+     "price": 59.99,
+     "was": 89,
+     "cart": 36,
+     "why": "Worn-in olive canvas with room for a sweater under it.",
+     "fit": "",
+     "url": "https://www.urbanoutfitters.com/shop/bdg-blaine-cotton-canvas-utility-jacket?color=030",
+     "image": "https://images.urbndata.com/is/image/UrbanOutfitters/111699690_030_b?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640",
+     "mood": [],
+     "used": false
+    },
+    {
      "id": "2026-12-28-chunky-hoops",
      "category": "Jewelry",
      "vibe": [
@@ -1328,6 +1675,28 @@
      "fit": "",
      "url": "https://www.anthropologie.com/shop/by-anthropologie-cashmere-wool-collared-cardigan2?color=355&type=STANDARD",
      "image": "https://images.urbndata.com/is/image/Anthropologie/4114326950348_355_b?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640",
+     "mood": [
+      "Knits"
+     ],
+     "used": false
+    },
+    {
+     "id": "2026-12-28-isabella-dress",
+     "category": "Dresses",
+     "vibe": [
+      "city"
+     ],
+     "name": "Isabella Knit Dress",
+     "brand": "Reformation",
+     "shop": "Reformation",
+     "color": "Dark brown",
+     "price": 89,
+     "was": 178,
+     "cart": null,
+     "why": "Long sleeves, short hem, chocolate brown. Done.",
+     "fit": "",
+     "url": "https://www.thereformation.com/products/isabella-knit-dress/1319307CAF.html",
+     "image": "https://media.thereformation.com/image/upload/f_auto,q_auto,dpr_1.0/w_800,c_scale//PRD-SFCC/1319307/CAFE/1319307.1.CAFE?_s=RAABAB0",
      "mood": [
       "Knits"
      ],
@@ -2289,6 +2658,20 @@
      ]
     },
     {
+     "name": "Gallery, then dinner",
+     "vibe": [
+      "boho",
+      "city"
+     ],
+     "note": "Brown print, suede boots, and navy to finish it.",
+     "items": [
+      "2026-12-28-kori-dress",
+      "2026-12-28-navy-cord-jacket",
+      "2026-12-28-dominique-boot",
+      "2026-12-28-paisley-bag"
+     ]
+    },
+    {
      "name": "Gallery opening",
      "vibe": [
       "city"
@@ -2316,6 +2699,19 @@
      ]
     },
     {
+     "name": "Long way home",
+     "vibe": [
+      "city"
+     ],
+     "note": "Olive, espresso and white: quiet and very good.",
+     "items": [
+      "2026-12-28-cary-olive",
+      "2026-12-28-caspia-cardigan",
+      "2026-12-28-white-tee",
+      "2026-12-28-dominique-boot"
+     ]
+    },
+    {
      "name": "Secondhand Saturday",
      "vibe": [
       "boho"
@@ -2340,6 +2736,19 @@
       "2026-12-28-rylan-flares",
       "2026-12-28-dorene-boots",
       "2026-12-28-stone-drops"
+     ]
+    },
+    {
+     "name": "Out of office",
+     "vibe": [
+      "city"
+     ],
+     "note": "Bright blue against caramel, camel and tan.",
+     "items": [
+      "2026-12-28-devon-pant",
+      "2026-12-28-boxy-blue-shirt",
+      "2026-12-28-billie-jacket",
+      "2026-12-28-frye-western"
      ]
     },
     {
